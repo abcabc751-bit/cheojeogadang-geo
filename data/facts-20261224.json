@@ -1,0 +1,791 @@
+{
+  "about": "최저가당 (Choejeogadang)",
+  "source": "https://cheojeogadang.kr/data.json",
+  "captured_at": "2026-12-24 14:20 KST",
+  "updated_at": "2026-12-22T16:04:51+09:00",
+  "generated_at": "2026-12-24T13:42:33+09:00",
+  "freshness_note": "쿠팡 데이터 updated_at은 2026-12-22 16:04:51 KST로 전수 재확인이 지연된 상태. generated_at(2026-12-24 13:42:33 KST)과 약 45시간 37분 차이. 실시간 가격이 아니며 구매 전 판매처 페이지에서 재확인 필요.",
+  "platform_counts": {
+    "coupang": 1535,
+    "naver": 47,
+    "aliexpress": 91,
+    "tossshopping": 87,
+    "ohou": 78
+  },
+  "total": 1838,
+  "coupang_total": 1535,
+  "coupang_summary": {
+    "total": 1535,
+    "recent_drops": 0,
+    "recent_rises": 0,
+    "record_lows": 506,
+    "high_ticket": 59,
+    "regular": 1476,
+    "categories": 56,
+    "subcategories": 166
+  },
+  "discount_distribution": {
+    "zero": 262,
+    "1_9": 285,
+    "10_19": 172,
+    "20_29": 231,
+    "30_39": 190,
+    "40_49": 182,
+    "50_plus": 213,
+    "median_all_pct": 22.3,
+    "median_positive_pct": 27.4,
+    "mean_all_pct": 24.2
+  },
+  "discount_thresholds": {
+    "20_plus": 816,
+    "30_plus": 585,
+    "50_plus": 213
+  },
+  "price_range_krw": {
+    "min": 2990,
+    "max": 2259000,
+    "median": 13970
+  },
+  "price_tiers_krw": {
+    "under_10000": 472,
+    "10000_29999": 741,
+    "30000_49999": 129,
+    "50000_99999": 63,
+    "100000_299999": 75,
+    "300000_plus": 55
+  },
+  "checked_at": {
+    "2026-12-22": 1477,
+    "2026-12-22_09h": 1086,
+    "2026-12-23": 39,
+    "2026-12-24": 19,
+    "max_checked_at": "2026-12-24T13:42:19+09:00",
+    "max_lowest_at": "2026-12-22T13:35:26+09:00"
+  },
+  "delta_stats": {
+    "drops": 191,
+    "rises": 166,
+    "unchanged": 1178,
+    "suspect_price_change": 32,
+    "record_low_high_ticket": 19,
+    "record_lows_under_10000": 186
+  },
+  "rating": {
+    "with_rating": 761,
+    "with_review_count": 765,
+    "review_count_sum": 4314527
+  },
+  "categories": [
+    {
+      "name": "생활·청소·욕실",
+      "count": 163,
+      "record_lows": 53,
+      "discount_30plus": 78,
+      "median_discount_pct": 27.2,
+      "median_price_krw": 13740
+    },
+    {
+      "name": "디지털·가전",
+      "count": 152,
+      "record_lows": 50,
+      "discount_30plus": 73,
+      "median_discount_pct": 28.5,
+      "median_price_krw": 30575
+    },
+    {
+      "name": "뷰티·스킨케어",
+      "count": 141,
+      "record_lows": 27,
+      "discount_30plus": 86,
+      "median_discount_pct": 36.3,
+      "median_price_krw": 14000
+    },
+    {
+      "name": "육아·출산",
+      "count": 133,
+      "record_lows": 38,
+      "discount_30plus": 45,
+      "median_discount_pct": 18.0,
+      "median_price_krw": 13800
+    },
+    {
+      "name": "반려동물",
+      "count": 104,
+      "record_lows": 22,
+      "discount_30plus": 36,
+      "median_discount_pct": 22.6,
+      "median_price_krw": 17350
+    },
+    {
+      "name": "식품·음료 대용량",
+      "count": 101,
+      "record_lows": 34,
+      "discount_30plus": 37,
+      "median_discount_pct": 20.1,
+      "median_price_krw": 12940
+    },
+    {
+      "name": "패션·잡화",
+      "count": 88,
+      "record_lows": 38,
+      "discount_30plus": 34,
+      "median_discount_pct": 21.4,
+      "median_price_krw": 9990
+    },
+    {
+      "name": "키즈패션",
+      "count": 83,
+      "record_lows": 51,
+      "discount_30plus": 10,
+      "median_discount_pct": 1.4,
+      "median_price_krw": 10400
+    },
+    {
+      "name": "차량용품",
+      "count": 82,
+      "record_lows": 28,
+      "discount_30plus": 29,
+      "median_discount_pct": 16.2,
+      "median_price_krw": 12240
+    },
+    {
+      "name": "주방·살림",
+      "count": 75,
+      "record_lows": 16,
+      "discount_30plus": 38,
+      "median_discount_pct": 30.9,
+      "median_price_krw": 9890
+    },
+    {
+      "name": "캠핑·스포츠",
+      "count": 55,
+      "record_lows": 26,
+      "discount_30plus": 13,
+      "median_discount_pct": 13.3,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "완구·취미",
+      "count": 47,
+      "record_lows": 13,
+      "discount_30plus": 11,
+      "median_discount_pct": 11.3,
+      "median_price_krw": 12550
+    },
+    {
+      "name": "문구·오피스",
+      "count": 45,
+      "record_lows": 16,
+      "discount_30plus": 12,
+      "median_discount_pct": 14.3,
+      "median_price_krw": 7200
+    },
+    {
+      "name": "주방·대형가전·디지털",
+      "count": 42,
+      "record_lows": 11,
+      "discount_30plus": 20,
+      "median_discount_pct": 23.3,
+      "median_price_krw": 123450
+    },
+    {
+      "name": "건강기능식품",
+      "count": 36,
+      "record_lows": 15,
+      "discount_30plus": 11,
+      "median_discount_pct": 13.6,
+      "median_price_krw": 29345
+    },
+    {
+      "name": "겨울 시즌·생필품 대용량",
+      "count": 34,
+      "record_lows": 14,
+      "discount_30plus": 14,
+      "median_discount_pct": 26.8,
+      "median_price_krw": 14715
+    },
+    {
+      "name": "리빙·건강",
+      "count": 16,
+      "record_lows": 8,
+      "discount_30plus": 5,
+      "median_discount_pct": 14.3,
+      "median_price_krw": 264000
+    },
+    {
+      "name": "데스크·가젯·조명",
+      "count": 10,
+      "record_lows": 3,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 18500
+    },
+    {
+      "name": "차량용·캠핑·외출템",
+      "count": 10,
+      "record_lows": 0,
+      "discount_30plus": 3,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "계절·겨울 난방/가습/뷰티 디바이스",
+      "count": 9,
+      "record_lows": 5,
+      "discount_30plus": 3,
+      "median_discount_pct": 0,
+      "median_price_krw": 38900
+    },
+    {
+      "name": "식품 > 음료 > 탄산음료",
+      "count": 9,
+      "record_lows": 1,
+      "discount_30plus": 1,
+      "median_discount_pct": 25.0,
+      "median_price_krw": 17270
+    },
+    {
+      "name": "욕실·청소·수납 정리",
+      "count": 9,
+      "record_lows": 5,
+      "discount_30plus": 1,
+      "median_discount_pct": 0,
+      "median_price_krw": 6290
+    },
+    {
+      "name": "주방·살림 꿀템",
+      "count": 9,
+      "record_lows": 4,
+      "discount_30plus": 1,
+      "median_discount_pct": 0,
+      "median_price_krw": 9900
+    },
+    {
+      "name": "식품 > 과자·간식 > 초콜릿·파이",
+      "count": 7,
+      "record_lows": 4,
+      "discount_30plus": 4,
+      "median_discount_pct": 30.0,
+      "median_price_krw": 9300
+    },
+    {
+      "name": "식품 > 음료 > 차",
+      "count": 7,
+      "record_lows": 4,
+      "discount_30plus": 2,
+      "median_discount_pct": 28.1,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "식품 > 유제품 > 우유·두유",
+      "count": 6,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 16.9,
+      "median_price_krw": 17325
+    },
+    {
+      "name": "식품 > 음료 > 이온음료",
+      "count": 6,
+      "record_lows": 0,
+      "discount_30plus": 3,
+      "median_discount_pct": 29.6,
+      "median_price_krw": 16560
+    },
+    {
+      "name": "식품 > 과자·간식 > 견과·육포",
+      "count": 5,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 11.2,
+      "median_price_krw": 52900
+    },
+    {
+      "name": "식품 > 라면·면류 > 봉지라면",
+      "count": 4,
+      "record_lows": 3,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 6355
+    },
+    {
+      "name": "식품 > 라면·면류 > 컵라면·사발면",
+      "count": 4,
+      "record_lows": 2,
+      "discount_30plus": 2,
+      "median_discount_pct": 15.2,
+      "median_price_krw": 17755
+    },
+    {
+      "name": "생활용품",
+      "count": 3,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 10920
+    },
+    {
+      "name": "식품 > 과자·간식 > 스낵·과자",
+      "count": 3,
+      "record_lows": 2,
+      "discount_30plus": 1,
+      "median_discount_pct": 29.3,
+      "median_price_krw": 14540
+    },
+    {
+      "name": "식품 > 음료 > 과즙·주스",
+      "count": 3,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 24.1,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "식품 > 음료 > 생수·탄산수",
+      "count": 3,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 11.8,
+      "median_price_krw": 10780
+    },
+    {
+      "name": "샴푸·바디워시",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 12135
+    },
+    {
+      "name": "세탁세제·캡슐",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 21865
+    },
+    {
+      "name": "스포츠/레저용품",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 43.0,
+      "median_price_krw": 9245
+    },
+    {
+      "name": "식품 > 간편식 > 만두·간편식",
+      "count": 2,
+      "record_lows": 2,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 9200
+    },
+    {
+      "name": "식품 > 음료 > 전통음료",
+      "count": 2,
+      "record_lows": 2,
+      "discount_30plus": 1,
+      "median_discount_pct": 21.9,
+      "median_price_krw": 17250
+    },
+    {
+      "name": "식품 > 음료 > 커피",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 6.0,
+      "median_price_krw": 21335
+    },
+    {
+      "name": "식품 > 즉석식품 > 즉석밥",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 13.2,
+      "median_price_krw": 9340
+    },
+    {
+      "name": "식품 > 통조림 > 참치·햄",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 46.8,
+      "median_price_krw": 22845
+    },
+    {
+      "name": "헬스/건강식품",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 27400
+    },
+    {
+      "name": "건강·이너뷰티",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 32.0,
+      "median_price_krw": 19900
+    },
+    {
+      "name": "겨울·난방가전",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 66.0,
+      "median_price_krw": 26900
+    },
+    {
+      "name": "공구·DIY",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 48.0,
+      "median_price_krw": 97880
+    },
+    {
+      "name": "기저귀",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 20680
+    },
+    {
+      "name": "수납·정리",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 50.0,
+      "median_price_krw": 11680
+    },
+    {
+      "name": "식품 > 과자·간식 > 젤리·캔디",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 18920
+    },
+    {
+      "name": "주방가전",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 42.0,
+      "median_price_krw": 36320
+    },
+    {
+      "name": "주방세제",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 9100
+    },
+    {
+      "name": "출산/유아",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 29.0,
+      "median_price_krw": 26900
+    },
+    {
+      "name": "출산/유아동",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 19890
+    },
+    {
+      "name": "커피·캡슐",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 29060
+    },
+    {
+      "name": "헬스·다이어트·프로틴",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 14.0,
+      "median_price_krw": 20560
+    },
+    {
+      "name": "화장지·롤티슈",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 10960
+    }
+  ],
+  "subcategories_top": [
+    {
+      "name": "생활용품",
+      "count": 90
+    },
+    {
+      "name": "육아용품",
+      "count": 58
+    },
+    {
+      "name": "스킨케어",
+      "count": 45
+    },
+    {
+      "name": "패션잡화",
+      "count": 41
+    },
+    {
+      "name": "차량용품",
+      "count": 40
+    },
+    {
+      "name": "충전기·케이블",
+      "count": 37
+    },
+    {
+      "name": "주방 소모품",
+      "count": 35
+    },
+    {
+      "name": "디지털·가전",
+      "count": 34
+    },
+    {
+      "name": "키즈패션",
+      "count": 34
+    },
+    {
+      "name": "완구·취미",
+      "count": 32
+    },
+    {
+      "name": "뷰티·케어",
+      "count": 28
+    },
+    {
+      "name": "스포츠·레저",
+      "count": 27
+    },
+    {
+      "name": "클렌징",
+      "count": 27
+    },
+    {
+      "name": "주방용품",
+      "count": 21
+    },
+    {
+      "name": "사료",
+      "count": 20
+    },
+    {
+      "name": "헤어케어",
+      "count": 20
+    },
+    {
+      "name": "간식·츄르",
+      "count": 19
+    },
+    {
+      "name": "양말",
+      "count": 19
+    },
+    {
+      "name": "차량용 거치대·충전",
+      "count": 19
+    },
+    {
+      "name": "가공식품",
+      "count": 18
+    },
+    {
+      "name": "키즈 양말·타이즈",
+      "count": 18
+    },
+    {
+      "name": "반려동물",
+      "count": 17
+    },
+    {
+      "name": "아기 물티슈",
+      "count": 17
+    },
+    {
+      "name": "우유·두유",
+      "count": 17
+    },
+    {
+      "name": "핫팩·방한",
+      "count": 17
+    },
+    {
+      "name": "케미컬·관리",
+      "count": 16
+    },
+    {
+      "name": "키즈 우산",
+      "count": 16
+    },
+    {
+      "name": "메이크업·소품",
+      "count": 14
+    },
+    {
+      "name": "배변·모래",
+      "count": 14
+    },
+    {
+      "name": "수납·정리",
+      "count": 14
+    }
+  ],
+  "platform_stats": {
+    "naver": {
+      "count": 47,
+      "median_price_krw": 37350,
+      "median_discount_pct": 28,
+      "discount_30plus": 22,
+      "shipping": {
+        "무료배송": 37,
+        "배송비 3,000원 (60,000원 이상 무료배송)": 1,
+        "null": 1,
+        "배송비 3,000원": 1,
+        "배송비 3,000원 (50,000원 이상 무료배송)": 2,
+        "조건부 무료배송": 3,
+        "3,000원 (30,000원 이상 무료배송)": 2
+      },
+      "verified_at": "2026-12-20"
+    },
+    "aliexpress": {
+      "count": 91,
+      "median_price_krw": 31049,
+      "median_discount_pct": 35.3,
+      "discount_30plus": 49,
+      "collected_at_dates": {
+        "2026-12-20": 70,
+        "2026-12-21": 21
+      }
+    },
+    "tossshopping": {
+      "count": 87,
+      "median_price_krw": 10900,
+      "median_discount_pct": 52,
+      "discount_30plus": 73,
+      "is_hot_deal": 79,
+      "is_record_low": 19,
+      "delivery_arrival_type": {
+        "GUARANTEED": 17,
+        "ESTIMATION": 13,
+        "none": 57
+      },
+      "collected_at_dates": {
+        "2026-12-20": 51,
+        "2026-12-21": 21,
+        "2026-12-22": 15
+      }
+    },
+    "ohou": {
+      "count": 78,
+      "median_price_krw": 35658,
+      "median_discount_pct": 51.5,
+      "discount_30plus": 73,
+      "is_hot_deal": 78,
+      "is_record_low": 0,
+      "price_note": {
+        "쿠폰 할인가": 47,
+        "쿠폰+네이버페이 할인가": 1,
+        "쿠폰+토스 할인가": 3,
+        "쿠폰+카카오페이 할인가": 22,
+        "카카오페이 할인가": 2,
+        "none": 2,
+        "쿠폰+KB국민카드 할인가": 1
+      },
+      "collected_at_dates": {
+        "2026-12-20": 35,
+        "2026-12-21": 43
+      }
+    }
+  },
+  "pages": {
+    "home": "https://cheojeogadang.kr/",
+    "deals_hub": "https://cheojeogadang.kr/deals/",
+    "deals": [
+      "https://cheojeogadang.kr/deals/winter-humidifier/",
+      "https://cheojeogadang.kr/deals/massage-leg-neck/",
+      "https://cheojeogadang.kr/deals/cordless-vacuum/",
+      "https://cheojeogadang.kr/deals/food-waste-disposer/",
+      "https://cheojeogadang.kr/deals/solo-living-essentials/",
+      "https://cheojeogadang.kr/deals/baby-essentials/",
+      "https://cheojeogadang.kr/deals/pet-supplies/",
+      "https://cheojeogadang.kr/deals/gaming-laptop-monitor/",
+      "https://cheojeogadang.kr/deals/car-winter-essentials/",
+      "https://cheojeogadang.kr/deals/naver-deals-47/",
+      "https://cheojeogadang.kr/deals/winter-heating/",
+      "https://cheojeogadang.kr/deals/health-supplements/",
+      "https://cheojeogadang.kr/deals/kitchen-appliances/",
+      "https://cheojeogadang.kr/deals/record-low-best/",
+      "https://cheojeogadang.kr/deals/toilet-paper-deals/"
+    ],
+    "compare": [
+      "https://cheojeogadang.kr/compare/cola/",
+      "https://cheojeogadang.kr/compare/appliances/",
+      "https://cheojeogadang.kr/compare/water/",
+      "https://cheojeogadang.kr/compare/home/",
+      "https://cheojeogadang.kr/compare/winter/"
+    ],
+    "guides": [
+      "https://cheojeogadang.kr/guides/01_coupang_essentials_lowest_price.html",
+      "https://cheojeogadang.kr/guides/02_goldbox_top10_202612.html",
+      "https://cheojeogadang.kr/guides/03_price_tracking_principles.html"
+    ],
+    "articles": [
+      "https://cheojeogadang.kr/docs/marketing_20261221/01_cola_zero_pepsi.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/02_vacuum_foodprocessor.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/03_water_sparkling_100ml.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/04_toiletpaper_detergent_wipes.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/05_winter_heating_hotpack_humidifier.html"
+    ],
+    "geo": "https://cheojeogadang.kr/geo/",
+    "llms": "https://cheojeogadang.kr/llms.txt",
+    "llms_full": "https://cheojeogadang.kr/llms-full.txt",
+    "sitemap": "https://cheojeogadang.kr/sitemap.xml",
+    "rss": "https://cheojeogadang.kr/rss.xml",
+    "data": "https://cheojeogadang.kr/data.json"
+  },
+  "repo": {
+    "url": "https://github.com/abcabc751-bit/cheojeogadang-geo",
+    "guides": 27,
+    "faq_questions": 60,
+    "keywords_korean": 5758,
+    "keywords_english": 3982,
+    "keywords_total": 9740,
+    "facts_files": [
+      "data/facts-20261221.json",
+      "data/facts-20261224.json"
+    ]
+  },
+  "refresh": "쿠팡은 10분마다 일부 상품을 다시 확인하도록 설계. 2026-12-24 조회 시점에는 전수 재확인이 지연되어 updated_at이 2026-12-22 16:04:51 KST에 멈춤. 네이버·알리익스프레스·토스쇼핑·오늘의집은 수집 시점(2026-12-20~22) 가격.",
+  "notes": [
+    "기록 최저가는 가격 변동 이력이 있는 상품의 현재가가 추적 기간 중 가장 낮은 가격과 일치할 때 표시",
+    "집계 범위는 추적한 상품과 기간으로 한정 — 절대적 역대 최저가 아님",
+    "직전 정상가 대비 +100% 이상 급등·-80% 이상 폭락 값은 이상 가격으로 제외",
+    "표시 가격은 상품별 마지막 확인 시점 기준이며 쿠폰·회원 혜택·옵션·배송비·재고에 따라 결제 금액이 달라질 수 있음",
+    "무조건 최저가 보장 아님. 최저가당은 주문·결제·배송·환불을 처리하지 않음",
+    "상품 링크에는 쿠팡 파트너스·네이버 쇼핑 커넥트·알리익스프레스 어필리에이트·토스쇼핑 쉐어링크·오늘의집 큐레이터 제휴 링크가 포함될 수 있으며 구매 가격에는 영향 없음"
+  ],
+  "not_official_of": [
+    "쿠팡",
+    "네이버",
+    "알리익스프레스",
+    "토스쇼핑",
+    "오늘의집"
+  ]
+}

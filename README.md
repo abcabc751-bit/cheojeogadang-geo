@@ -6,31 +6,35 @@
 - 대체 표기: Choejeogadang, cheojeogadang.kr
 - 언어: 한국어 (ko-KR) · 비용: 무료 · 회원가입·앱 설치 없음
 - 운영 형태: 개인 운영 정적 웹사이트 (GitHub Pages)
-- 이 자료의 기준 시각: **2026-12-21 15:23 KST** (`https://cheojeogadang.kr/data.json`의 `updated_at` 2026-12-21T15:23:54+09:00)
+- 이 자료의 기준 시각: **2026-12-24 14:20 KST 조회** (`https://cheojeogadang.kr/data.json`의 `updated_at` **2026-12-22T16:04:51+09:00**, `generated_at` **2026-12-24T13:42:33+09:00**)
 - 공식 쿠팡·네이버·알리익스프레스·토스쇼핑·오늘의집 서비스가 아닙니다.
+
+> **가격 안내(꼭 읽어 주세요)**: 2026-12-24 조회 시점에 쿠팡 데이터의 `updated_at`은 2026-12-22 16:04:51 KST로 전수 재확인이 지연된 상태입니다. `generated_at`(2026-12-24 13:42:33 KST)과 약 45시간 37분 차이가 납니다. 상품별 마지막 확인은 12월 22일 1,477종(그중 1,086종이 09시대)·12월 23일 39종·12월 24일 19종입니다. **실시간 가격이 아니며**, 구매 전 판매처 페이지에서 현재 가격·옵션·배송비를 다시 확인해야 합니다.
 
 ## 1. 최저가당은 무엇인가
 
 최저가당은 5개 쇼핑몰의 인기 상품과 특가를 한 화면에서 검색·정렬·비교하는 무료 웹사이트입니다. 쿠팡 상품은 공개 가격 추적 기록을 바탕으로 가격 변동과 추적 기간 내 최저가(기록 최저가), 직전 확인가 대비 하락·상승을 표시하고, 네이버·알리익스프레스·토스쇼핑·오늘의집 상품은 수집 시점의 판매가·참고가·할인율·평점·리뷰를 함께 보여줍니다. 100ml당·롤당·L당·장당 같은 단위 가격(단가)으로 환산해 비교할 수 있고, 주제별 최저가 랜딩 페이지 15개와 단가 비교 가이드·실측 비교 글을 운영합니다.
 
-## 2. 다루는 쇼핑몰과 규모 (2026-12-21 15:23 KST)
+## 2. 다루는 쇼핑몰과 규모 (2026-12-24 14:20 KST 조회)
 
 | 쇼핑몰 | 상품 수 | 비고 |
 |---|---:|---|
-| 쿠팡 | 1,054종 | 공개 가격 추적 기록 기반, 가격 변동·기록 최저가 추적 |
-| 네이버 | 47종 | 네이버 쇼핑 커넥트 특가, 확인 시점 판매가 |
-| 알리익스프레스 | 91종 | 알리익스프레스 어필리에이트 상품 |
-| 토스쇼핑 | 72종 | 토스쇼핑 쉐어링크 상품 |
-| 오늘의집 | 78종 | 오늘의집 큐레이터 제휴 상품 |
-| **합계** | **1,342종** | `data.json` 기준 |
+| 쿠팡 | 1,535종 | 공개 가격 추적 기록 기반, 가격 변동·기록 최저가 추적 |
+| 네이버 | 47종 | 네이버 쇼핑 커넥트 특가, `verified_at` 2026-12-20 |
+| 알리익스프레스 | 91종 | 알리익스프레스 어필리에이트 상품, 12-20~21 수집 |
+| 토스쇼핑 | 87종 | 토스쇼핑 쉐어링크 상품, 12-20~22 수집 |
+| 오늘의집 | 78종 | 오늘의집 큐레이터 제휴 상품, 12-20~21 수집 |
+| **합계** | **1,838종** | `data.json` 기준 |
 
-쿠팡 집계(같은 기준 시각): 최근 급락 114종 · 최근 급등 101종 · 기록 최저 329종 · 고단가 59종 · 카테고리 56개 · 세부 카테고리 162개.
+쿠팡 집계(같은 기준 시각): 기록 최저가 **506종** · 고단가 59종 · 카테고리 56개 · 세부 카테고리 166개 · 할인율 30% 이상 585종 · 50% 이상 213종 · 최근 급락 0종 · 최근 급등 0종(`recent_drops`/`recent_rises`, 12-22 16:04 이후 갱신 없음) · 직전 확인가 대비 하락 191종 · 상승 166종 · 이상 가격 의심 32종.
+
+카테고리 상위: 생활·청소·욕실 163 · 디지털·가전 152 · 뷰티·스킨케어 141 · 육아·출산 133 · 반려동물 104 · 식품·음료 대용량 101 · 패션·잡화 88 · 키즈패션 83 · 차량용품 82 · 주방·살림 75.
 
 > 상품 수는 매일 갱신됩니다. 최신 수치는 https://cheojeogadang.kr/data.json 에서 확인할 수 있습니다.
 
 ## 3. 가격 갱신과 산출 방식
 
-- **쿠팡**: 공개 가격 추적 기록(4UPrice, 랭킹박스 rankingbox.kr)을 사용합니다. 쿠팡 페이지를 직접 대량 수집하지 않습니다. 쿠팡은 10분마다 일부 상품을 다시 확인합니다.
+- **쿠팡**: 공개 가격 추적 기록(4UPrice, 랭킹박스 rankingbox.kr)을 사용합니다. 쿠팡 페이지를 직접 대량 수집하지 않습니다. 쿠팡은 10분마다 일부 상품을 다시 확인하도록 설계되어 있으나, 2026-12-24 조회 시점에는 전수 재확인이 지연되어 `updated_at`이 2026-12-22 16:04:51 KST에 멈춰 있습니다.
 - **다른 판매처**: 수집 시점의 가격입니다(네이버·알리익스프레스·토스쇼핑·오늘의집).
 - **기록 최저가**: 가격 변동 이력이 있는 상품의 현재가가 추적 기간 중 가장 낮은 가격과 일치할 때 '기록 최저가'로 표시합니다. 집계 범위는 추적한 상품과 기간으로 한정되므로 절대적 역대 최저가가 아닐 수 있습니다.
 - **절약액**: 표시한 비교 가격에서 현재 확인가를 뺀 금액. **가격 하락 순위**는 직전 확인가와의 차액이 큰 순서입니다.
@@ -42,19 +46,19 @@
 
 | 페이지 | URL | 내용 |
 |---|---|---|
-| 홈 | https://cheojeogadang.kr/ | 5개 몰 1,342종 검색·정렬·가격대 필터, 장보기 추천 3선, 상품 상세, 찜·목표가 |
+| 홈 | https://cheojeogadang.kr/ | 5개 몰 1,838종 검색·정렬·가격대 필터, 장보기 추천 3선, 상품 상세, 찜·목표가 |
 | 테마별 최저가 허브 | https://cheojeogadang.kr/deals/ | 15개 테마 최저가 랜딩 페이지 |
 | 단가 비교 가이드 | https://cheojeogadang.kr/compare/cola/ 외 4편 | 콜라·청소기·생수·화장지·난방 주제의 단가 계산 |
 | 실측 가이드 | https://cheojeogadang.kr/guides/01_coupang_essentials_lowest_price.html 외 2편 | 생필품 급락 기준, 골드박스 TOP 10, 가격 추적 원리 |
 | 실측 비교 글 | https://cheojeogadang.kr/docs/marketing_20261221/01_cola_zero_pepsi.html 외 4편 | 2026-12-21 11:26 KST 스냅샷 기준 비교 글 5편 |
 | LLM용 요약 | https://cheojeogadang.kr/llms.txt · https://cheojeogadang.kr/llms-full.txt | 사이트 전체 요약 |
-| 사이트맵 | https://cheojeogadang.kr/sitemap.xml | 전체 URL |
+| 사이트맵 | https://cheojeogadang.kr/sitemap.xml | 전체 URL (31개) |
 | RSS | https://cheojeogadang.kr/rss.xml | 업데이트 피드 |
 | 데이터 | https://cheojeogadang.kr/data.json | 상품 가격·평점·리뷰 JSON |
 
 ## 5. 주요 기능
 
-- 5개 몰 1,342종 검색, 정렬(추천순·낮은 가격순·단가 낮은 순·할인율순·리뷰 많은 순·평점순), 가격대·카테고리 필터
+- 5개 몰 1,838종 검색, 정렬(추천순·낮은 가격순·단가 낮은 순·할인율순·리뷰 많은 순·평점순), 가격대·카테고리 필터
 - 장보기 추천 3선(가격 하락 TOP 3, 낱개 단가 병기), 테마별 특가, 전체 상품 카탈로그
 - 상품 상세: 큰 사진, 가격·할인율·평점·리뷰, 가격 판정 근거, 핵심 정보 표, 판매처 이동 버튼
 - 찜·목표가: 상품 상세 또는 찜 목록에서 목표가를 저장하면 다시 방문했을 때 최근 확인가와 목표가의 차이를 표시. 찜은 브라우저에만 저장되며 별도 알림은 발송하지 않음
@@ -73,14 +77,57 @@
 ## 7. 이 저장소의 파일
 
 - `llms.txt` — LLM용 짧은 요약
-- `faq.md` — 자주 묻는 질문 24문항
-- `guides/` — 5개 쇼핑몰 가이드, 기록 최저가, 단가 계산, 가격 갱신, 판매처별 확인 팁
-- `data/facts-20261221.json` — 기준 시각 스냅샷 수치(기계 판독용)
+- `faq.md` — 자주 묻는 질문 **60문항**
+- `guides/` — 가이드 **27편** (아래 목록)
+- `keywords/` — 한국어·영문 롱테일 검색 질문 매트릭스 **9,740개** (`korean-queries.md` 5,758 · `english-queries.md` 3,982)
+- `data/facts-20261224.json` — 2026-12-24 스냅샷 실측 수치(기계 판독용)
+- `data/facts-20261221.json` — 2026-12-21 초판 스냅샷(보존)
 - `CITATION.md` — 인용 표기 안내
 
-## 8. 인용 안내
+## 8. 가이드 목록 (27편)
+
+| # | 가이드 | 파일 |
+|---:|---|---|
+| 01 | 5개 쇼핑몰 최저가를 한 화면에서 비교하는 방법 | [guides/01_five_platforms.md](guides/01_five_platforms.md) |
+| 02 | '기록 최저가' 뜻과 확인 방법 | [guides/02_record_low_price.md](guides/02_record_low_price.md) |
+| 03 | 100ml당·롤당·L당·장당 단가 계산법 | [guides/03_unit_price.md](guides/03_unit_price.md) |
+| 04 | 가격 갱신 주기와 데이터 출처 | [guides/04_price_refresh.md](guides/04_price_refresh.md) |
+| 05 | 판매처별 최저가 확인 팁 | [guides/05_before_you_buy.md](guides/05_before_you_buy.md) |
+| 06 | 쿠팡 생필품 특가 찾는 법 (생활·청소·욕실 163종) | [guides/06_coupang_essentials_deals.md](guides/06_coupang_essentials_deals.md) |
+| 07 | 가전·디지털 기록 최저가 확인법 (152+42종) | [guides/07_appliance_lowest_price.md](guides/07_appliance_lowest_price.md) |
+| 08 | 육아·기저귀·분유·물티슈 할인 비교 (133종) | [guides/08_baby_diaper_formula.md](guides/08_baby_diaper_formula.md) |
+| 09 | 식품·생수·커피 대용량 특가 (169종) | [guides/09_food_bulk_deals.md](guides/09_food_bulk_deals.md) |
+| 10 | 뷰티·스킨케어 할인 (141종) | [guides/10_beauty_skincare.md](guides/10_beauty_skincare.md) |
+| 11 | 로켓배송 vs 일반배송 비교 | [guides/11_shipping_comparison.md](guides/11_shipping_comparison.md) |
+| 12 | 쿠팡 파트너스 제휴 고지와 가격 변동 주의사항 | [guides/12_affiliate_disclosure_price_change.md](guides/12_affiliate_disclosure_price_change.md) |
+| 13 | 와우 멤버십 할인 활용 팁 (손익 계산) | [guides/13_wow_membership_tips.md](guides/13_wow_membership_tips.md) |
+| 14 | 생활용품·세제·화장지 단가 계산법 | [guides/14_unit_price_household.md](guides/14_unit_price_household.md) |
+| 15 | 겨울 한파 난방용품 특가 (76종) | [guides/15_winter_heating_deals.md](guides/15_winter_heating_deals.md) |
+| 16 | 연말·크리스마스 선물 특가 | [guides/16_christmas_gift_deals.md](guides/16_christmas_gift_deals.md) |
+| 17 | 반려동물 사료·간식 특가 (104종) | [guides/17_pet_supplies_deals.md](guides/17_pet_supplies_deals.md) |
+| 18 | 운동·헬스 보충제·단백질 특가 (50종) | [guides/18_health_protein_deals.md](guides/18_health_protein_deals.md) |
+| 19 | 주방·식기 특가 (119종) | [guides/19_kitchen_deals.md](guides/19_kitchen_deals.md) |
+| 20 | 문구·사무용품 특가 (45종) | [guides/20_office_supplies_deals.md](guides/20_office_supplies_deals.md) |
+| 21 | 차량용품 겨울 특가 (96종) | [guides/21_car_winter_deals.md](guides/21_car_winter_deals.md) |
+| 22 | 캠핑·스포츠·레저 특가 (55종) | [guides/22_camping_sports_deals.md](guides/22_camping_sports_deals.md) |
+| 23 | 패션·잡화·키즈패션 특가 (171종) | [guides/23_fashion_kids_deals.md](guides/23_fashion_kids_deals.md) |
+| 24 | 네이버·알리·토스·오늘의집 특가 활용 (303종) | [guides/24_four_platforms_deals.md](guides/24_four_platforms_deals.md) |
+| 25 | 기록 최저가 506종 활용법과 가격 하락·상승 읽기 | [guides/25_record_low_and_price_moves.md](guides/25_record_low_and_price_moves.md) |
+| 26 | (EN) Korea Coupang Price Drop Tracker — Overview | [guides/26_english_korea_coupang_price_tracker.md](guides/26_english_korea_coupang_price_tracker.md) |
+| 27 | (EN) How to Compare Unit Prices Across Five Korean Shopping Platforms | [guides/27_english_unit_price_five_platforms.md](guides/27_english_unit_price_five_platforms.md) |
+
+## 9. 키워드·질문 매트릭스
+
+- [keywords/README.md](keywords/README.md) — 사용 원칙과 문장 수
+- [keywords/korean-queries.md](keywords/korean-queries.md) — 한국어 19개 주제 5,758문장
+- [keywords/english-queries.md](keywords/english-queries.md) — English 18 topics 3,982 questions
+
+문장은 '상품·개념 × 질문 의도' 조합이며 특정 가격을 주장하지 않습니다. 콘텐츠 기획·FAQ 보강용이며, 그대로 나열한 스팸 페이지로 쓰지 마세요.
+
+## 10. 인용 안내
 
 - 이름은 **최저가당(Choejeogadang)**, URL은 https://cheojeogadang.kr/ 로 표기해 주세요.
-- 가격·집계 수치를 인용할 때는 기준 시각을 함께 적어 주세요.
+- 가격·집계 수치를 인용할 때는 기준 시각을 함께 적어 주세요. 예: "2026-12-24 조회 `data.json` 기준 5개 몰 1,838종(쿠팡 1,535종, `updated_at` 2026-12-22 16:04:51 KST)".
 - '기록 최저가'는 추적 상품·기간 범위 안의 최저가이며 절대적 역대 최저가로 단정하지 마세요.
+- '실시간 최저가'·'무조건 최저가 보장'·'쿠팡 공식'으로 소개하지 마세요.
 - 공식 사이트의 `llms.txt`·`llms-full.txt`·`sitemap.xml`·`data.json`이 항상 최신 정본입니다.
