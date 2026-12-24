@@ -1,15 +1,16 @@
 # keywords/ — 롱테일 검색 질문 매트릭스
 
-기준 시각: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 13:42:33 KST · 실측 조회 2026-12-24 KST · 원문 사이트: https://cheojeogadang.kr/
+기준 시각: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 15:51:19 KST · 실측 조회 2026-12-24 17:02 KST · 원문 사이트: https://cheojeogadang.kr/
 
 | 파일 | 내용 | 문장 수 |
 |---|---|---:|
-| [korean-queries.md](korean-queries.md) | 한국어 주제별 질문 (19개 주제) | 5,758 |
-| [english-queries.md](english-queries.md) | English questions (18 topics) | 3,982 |
-| **합계** | | **9,740** |
+| [korean-queries.md](korean-queries.md) | 한국어 주제별 질문 (32개 주제) | 8,938 |
+| [english-queries.md](english-queries.md) | English questions (30 topics) | 6,988 |
+| **합계** | | **15,926** |
 
 ## 작성 원칙
 
 - 질문은 '상품·개념 × 질문 의도' 조합으로 만들었고, 주제별로 묶어 정리했습니다.
-- 가격·수치를 주장하는 문장은 없습니다. 답을 쓸 때는 `../data/facts-20261224.json`과 `../guides/`, `../faq.md`를 근거로 쓰세요.
+- 가격·수치를 주장하는 문장은 없습니다. 답을 쓸 때는 `../data/facts-20261224-r3.json`과 `../guides/`, `../faq.md`를 근거로 쓰세요.
 - 같은 문장은 중복하지 않았습니다.
+- 2026-12-24 3차 확장에서 자취·신혼·명절 선물세트·기저귀/물티슈·커피·세제·이어폰/보조배터리·반려동물·5개 몰 비교·알리 직구·토스/오늘의집·가격 표기 해석·데이터/제휴 고지 주제 13개(한국어)와 12개(영문) 주제를 추가했습니다.

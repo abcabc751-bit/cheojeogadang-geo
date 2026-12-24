@@ -1,5 +1,7 @@
 # How to Compare Unit Prices Across Five Korean Shopping Platforms (2026 Snapshot)
 
+> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 17:02 KST measurements see `data/facts-20261224-r3.json`, `README.md` and `faq.md`.
+
 Reference time: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 13:42:33 KST · measured 2026-12-24 KST · Website: https://cheojeogadang.kr/
 
 Korean shopping platforms sell the same product in many bundle sizes. **Cheojeogadang (최저가당)** calculates unit prices (per 100 ml, per roll, per liter, per sheet) and offers a "lowest unit price" sort across its five platforms. This guide explains the formulas with real items from the 2026-12-24 snapshot of `https://cheojeogadang.kr/data.json`.

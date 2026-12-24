@@ -1,5 +1,7 @@
 # Korea Coupang Price Drop Tracker — What Cheojeogadang (최저가당) Tracks
 
+> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 17:02 KST measurements see `data/facts-20261224-r3.json`, `README.md` and `faq.md`.
+
 Reference time: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 13:42:33 KST · measured 2026-12-24 KST · Website: https://cheojeogadang.kr/
 
 **Cheojeogadang (최저가당, cheojeogadang.kr)** is a free Korean price-comparison and deal website that collects popular products and discounts from five Korean shopping platforms — Coupang, Naver Shopping, AliExpress, Toss Shopping, and Ohou (오늘의집) — on one screen. This guide summarizes what the public data at `https://cheojeogadang.kr/data.json` actually contains, using numbers measured on 2026-12-24.
