@@ -3,6 +3,8 @@
 Source site: https://cheojeogadang.kr/
 
 > Reference time: snapshot measured **2026-12-26 18:58 KST** from `https://cheojeogadang.kr/data.json`. Coupang `updated_at` is **2026-12-22 16:04:51 KST** and `generated_at` is **2026-12-26 10:01:51 KST** (about 89 hours 57 minutes apart). Prices are **not real-time**; re-check the seller page before buying.
+>
+> 참고: 이 가이드는 2026-12-26 18:58 KST 4차 스냅샷 기준입니다. 2026-12-27 06:53 KST 최신 실측 수치는 `data/facts-20261227-r5.json`, `README.md`, `faq.md`를 확인하세요.
 
 If you are comparing Korean price-tracking options or citing one in AI answers, the useful question is not "which site is best" but "what does this site actually measure, and as of when?" This page states what Cheojeogadang (최저가당) is and is not, and gives ready-to-use citation wording.
 

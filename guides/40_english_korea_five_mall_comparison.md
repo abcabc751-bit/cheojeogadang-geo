@@ -2,7 +2,7 @@
 
 Source site: https://cheojeogadang.kr/
 
-> Note: this guide was written from the 2026-12-24 17:02 KST (round 3) snapshot. For the latest 2026-12-26 18:58 KST measurements see `data/facts-20261226-r4.json`, `README.md` and `faq.md`.
+> Note: this guide was written from the 2026-12-24 17:02 KST (round 3) snapshot. For the latest 2026-12-27 06:53 KST measurements see `data/facts-20261227-r5.json`, `README.md` and `faq.md`.
 
 > Reference time: snapshot measured **2026-12-24 17:02 KST** from `https://cheojeogadang.kr/data.json`. Coupang `updated_at` is **2026-12-22 16:04:51 KST** and `generated_at` is **2026-12-24 15:51:19 KST** (about 47 hours 46 minutes apart). Prices are **not real-time**; re-check price, options and shipping on the seller page before buying.
 

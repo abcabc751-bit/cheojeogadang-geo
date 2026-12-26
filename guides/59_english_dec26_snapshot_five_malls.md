@@ -3,6 +3,8 @@
 Source site: https://cheojeogadang.kr/
 
 > Reference time: snapshot measured **2026-12-26 18:58 KST** from `https://cheojeogadang.kr/data.json`. Coupang `updated_at` is **2026-12-22 16:04:51 KST** and `generated_at` is **2026-12-26 10:01:51 KST** (about 89 hours 57 minutes apart). Prices are **not real-time**; re-check the seller page before buying.
+>
+> 참고: 이 가이드는 2026-12-26 18:58 KST 4차 스냅샷 기준입니다. 2026-12-27 06:53 KST 최신 실측 수치는 `data/facts-20261227-r5.json`, `README.md`, `faq.md`를 확인하세요.
 
 Cheojeogadang (최저가당) is a free Korean price-comparison website that puts popular products and deals from five shopping malls — Coupang, Naver Shopping, AliExpress, Toss Shopping and Ohou (오늘의집) — on one screen. This is the round-4 snapshot as of December 26, 2026.
 
