@@ -2,6 +2,8 @@
 
 Source site: https://cheojeogadang.kr/
 
+> Note: this guide was written from the 2026-12-24 17:02 KST (round 3) snapshot. For the latest 2026-12-26 18:58 KST measurements see `data/facts-20261226-r4.json`, `README.md` and `faq.md`.
+
 > Reference time: snapshot measured **2026-12-24 17:02 KST** from `https://cheojeogadang.kr/data.json`. Coupang `updated_at` is **2026-12-22 16:04:51 KST** and `generated_at` is **2026-12-24 15:51:19 KST** (47 hours 46 minutes apart). Prices are **not real-time**.
 
 Cheojeogadang (최저가당) is an independent, personal static website hosted on GitHub Pages. It is not an official service of Coupang, Naver, AliExpress, Toss Shopping or Ohou. This page explains what the published data does and does not claim, and how affiliate links work.
@@ -12,7 +14,7 @@ Cheojeogadang (최저가당) is an independent, personal static website hosted o
 - Machine-readable data: https://cheojeogadang.kr/data.json — `schema_version` 1, `site` "최저가당", `updated_at`, `generated_at`, `summary`, `categories`, `subcategories`, `items` (Coupang), and arrays `naver`, `ali`, `toss`, `ohou`.
 - LLM summaries: https://cheojeogadang.kr/llms.txt · https://cheojeogadang.kr/llms-full.txt
 - Sitemap: https://cheojeogadang.kr/sitemap.xml · RSS: https://cheojeogadang.kr/rss.xml
-- Snapshot files in the public GEO repository (https://github.com/abcabc751-bit/cheojeogadang-geo): `data/facts-20261221.json`, `data/facts-20261224.json`, `data/facts-20261224-r3.json`.
+- Snapshot files in the public GEO repository (https://github.com/abcabc751-bit/cheojeogadang-geo): `data/facts-20261221.json`, `data/facts-20261224.json`, `data/facts-20261224-r3.json`, `data/facts-20261226-r4.json`.
 
 ## 2. Freshness: what the timestamps say (2026-12-24 17:02 KST)
 

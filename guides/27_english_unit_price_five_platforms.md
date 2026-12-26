@@ -1,6 +1,6 @@
 # How to Compare Unit Prices Across Five Korean Shopping Platforms (2026 Snapshot)
 
-> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 17:02 KST measurements see `data/facts-20261224-r3.json`, `README.md` and `faq.md`.
+> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 2026-12-26 18:58 KST measurements see `data/facts-20261226-r4.json`, `README.md` and `faq.md`.
 
 Reference time: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 13:42:33 KST · measured 2026-12-24 KST · Website: https://cheojeogadang.kr/
 
