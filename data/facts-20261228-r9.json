@@ -2519,6 +2519,32 @@
     "verified": true,
     "http_status_checked_at_2026_12_27": 200
   },
+  "abacus_counters": {
+    "measured_at_kst": "2026-12-28 08:40 KST",
+    "backend": "https://abacus.jasoncameron.dev (GET /get, 증가 없음)",
+    "namespace": "abcabc751-bit.github.io",
+    "visit_total": 1512,
+    "click_total": 24,
+    "click_by_platform": {
+      "coupang": 12,
+      "naver": 5,
+      "ali": 1,
+      "toss": 5,
+      "ohou": 0,
+      "klook": 0,
+      "home_top1": 0
+    },
+    "visit_by_source": {
+      "direct": 1333,
+      "youtube": 71,
+      "other": 69,
+      "google": 4,
+      "naver": 2,
+      "daum": 0
+    },
+    "item_landing": 214,
+    "note": "사이트 assets/visitor_tracker.js가 사용하는 Abacus 카운터를 2026-12-28 08:40 KST에 GET /get으로 읽은 값(증가 없음)이다. visit_total은 같은 브라우저 30분 쿨다운을 적용한 방문(세션) 누적, click_total은 상품(제휴) 링크 클릭 누적이다. ohou·klook·home_top1·daum 키는 404(기록 없음 → 0)이다. 사이트 홈에 누적 방문·클릭 수가 표시된다."
+  },
   "repo": {
     "url": "https://github.com/abcabc751-bit/cheojeogadang-geo",
     "guides": 175,
@@ -3096,7 +3122,8 @@
     "쿠팡레이더 PR #12(fd08201, 2026-12-28 07:59:04 KST 머지)로 사이트 geo/data/facts.json의 external_geo_repo가 8차(2b03ef8·160편·340문항·116,909개·facts-20261228-r8.json)로 갱신됨",
     "쿠팡레이더 PR #13(f2f1eeb, 2026-12-28 08:25:16 KST 머지, 19파일 +609/−607)로 테마 랜딩 4종이 12-28 06:12 실측으로 갱신되고 허브·홈·사이트맵·geo 라벨이 2,019종/1,716종/558종/1,436종(08:00:06) 기준으로 바뀜. data.json·affiliate_url·workflows 변경 없음",
     "사이트 geo/data/facts.json의 external_geo_repo는 아직 8차(2b03ef8)를 가리킴 — 9차 push 후 다음 동기화에서 갱신 필요(범위 밖이라 coupang-radar는 수정하지 않음)",
-    "cheojeogadang-geo 9차 확장: 가이드 175편 · FAQ 370문항 · 검색 질문 135,259개(한국어 68,540·영문 66,719) · data/facts-20261228-r9.json 신설"
+    "cheojeogadang-geo 9차 확장: 가이드 175편 · FAQ 370문항 · 검색 질문 135,259개(한국어 68,540·영문 66,719) · data/facts-20261228-r9.json 신설",
+    "Abacus 카운터 실측(2026-12-28 08:40 KST, GET /get·증가 없음): 누적 방문 1,512 (direct 1,333·youtube 71·other 69·google 4·naver 2) · 누적 상품 클릭 24 (coupang 12·naver 5·toss 5·ali 1) · 쇼츠 직결(item landing) 214"
   ],
   "not_official_of": [
     "쿠팡",
