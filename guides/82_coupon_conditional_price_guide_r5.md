@@ -2,13 +2,13 @@
 
 원문 사이트: https://cheojeogadang.kr/
 
-> 기준 시각: **2026-12-27 06:53 KST**에 `https://cheojeogadang.kr/data.json`을 직접 조회한 **5차 스냅샷**입니다. 쿠팡 데이터의 `updated_at`은 **2026-12-22 16:04:51 KST**, `generated_at`은 **2026-12-26 10:01:51 KST**로, 실측 조회 시각은 `updated_at`보다 **4일 14시간 48분(110시간 48분)**, `generated_at`보다 **20시간 51분** 뒤입니다. 오늘의집 78종 전부와 토스쇼핑 40종은 `deal_ends_at`이 이미 지나 특가가 종료된 상태입니다. 실시간 가격이 아니므로 구매 전 판매처 페이지에서 가격·옵션·배송비를 다시 확인하세요.
+> 기준 시각: **2026-12-27 10:59 KST**에 `https://cheojeogadang.kr/data.json`을 직접 조회한 **6차 스냅샷(가격 재확인 복구 반영)**입니다. 쿠팡 `updated_at`·`generated_at`은 모두 **2026-12-27 10:48:48 KST**로, 2026-12-22 16:04:51 KST 이후 4일 14시간 44분 만에 전수 가격 재확인이 복구됐습니다. 쿠팡 1,684종 중 **1,425종(84.6%)**을 실제 재확인(rankingbox 465 + 4uprice 960)했고, 미확인 259종은 기존값을 유지합니다. 재확인 1,425종 중 이상 급변 32종을 제외하면 **하락 143 · 상승 234 · 변동 없음 1,016**이며, 기록 최저가 배지는 **535종(31.8%)**에 붙어 있습니다. 오늘의집 78종 전부와 토스쇼핑 40종(118종)은 `deal_ends_at`이 지나 특가 종료 상태입니다. 실시간 가격이 아니므로 구매 전 판매처 페이지에서 가격·옵션·배송비를 다시 확인하세요.
 
 ## 1. 몰별 가격 표시 방식
 
-| 몰 | 표시 가격의 성격 | 2026-12-27 06:53 KST 실측 |
+| 몰 | 표시 가격의 성격 | 2026-12-27 10:59 KST 실측 |
 |---|---|---|
-| 쿠팡 | 공개 가격 추적 기록 기반 현재가·직전가·추적 최저가 | 1,676종, `price_note` 없음 |
+| 쿠팡 | 공개 가격 추적 기록 기반 현재가·직전가·추적 최저가 | 1,684종, `price_note` 없음 |
 | 네이버 | `verified_at` 확인 시점 판매가·참고가·할인율 | 47종 전부 12-20 확인 |
 | 알리익스프레스 | Ad Center 표시가 또는 상품 페이지 실측가(신규 회원 혜택가 등) | 91종, `product_page_verified` true 7 / false 84 |
 | 토스쇼핑 | 특가·핫딜 가격 | 87종, 가격 없는 상품 5종, `deal_ends_at` 만료 40종 |
@@ -66,4 +66,4 @@
 - 기록 최저가 베스트: https://cheojeogadang.kr/deals/record-low-best/
 - 데이터: https://cheojeogadang.kr/data.json
 - 관련 가이드: [38_toss_ohou_deal_alerts.md](38_toss_ohou_deal_alerts.md) · [81_dec27_snapshot_expired_deals_r5.md](81_dec27_snapshot_expired_deals_r5.md) · [83_shipping_total_cost_guide_r5.md](83_shipping_total_cost_guide_r5.md)
-- 5차 스냅샷 요약: `data/facts-20261227-r5.json` · FAQ: [../faq.md](../faq.md) · 저장소 안내: [../README.md](../README.md)
+- 6차 복구 스냅샷 요약: `data/facts-20261227-r6.json` · 5차(복구 전 06:53) 요약: `data/facts-20261227-r5.json` · FAQ: [../faq.md](../faq.md) · 저장소 안내: [../README.md](../README.md)

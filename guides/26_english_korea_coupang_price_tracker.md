@@ -1,6 +1,6 @@
 # Korea Coupang Price Drop Tracker — What Cheojeogadang (최저가당) Tracks
 
-> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 2026-12-27 06:53 KST measurements see `data/facts-20261227-r5.json`, `README.md` and `faq.md`.
+> Note: this guide was written from the 2026-12-24 14:20 KST (round 2) snapshot. For the latest 2026-12-27 10:59 KST measurements (price re-check recovery: `updated_at` and `generated_at` 2026-12-27 10:48:48 KST; 1,987 items; 1,425 of 1,684 Coupang items re-checked, 259 kept; 535 record lows; 143 drops; 234 rises; 118 expired deals) see `data/facts-20261227-r6.json`, `README.md` and `faq.md`.
 
 Reference time: `data.json` `updated_at` 2026-12-22 16:04:51 KST · `generated_at` 2026-12-24 13:42:33 KST · measured 2026-12-24 KST · Website: https://cheojeogadang.kr/
 

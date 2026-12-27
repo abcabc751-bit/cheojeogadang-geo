@@ -2,7 +2,7 @@
 
 Source site: https://cheojeogadang.kr/
 
-> Note: this guide was written from the 2026-12-24 17:02 KST (round 3) snapshot. For the latest 2026-12-27 06:53 KST measurements see `data/facts-20261227-r5.json`, `README.md` and `faq.md`.
+> Note: this guide was written from the 2026-12-24 17:02 KST (round 3) snapshot. For the latest 2026-12-27 10:59 KST measurements (price re-check recovery: `updated_at` and `generated_at` 2026-12-27 10:48:48 KST; 1,987 items; 1,425 of 1,684 Coupang items re-checked, 259 kept; 535 record lows; 143 drops; 234 rises; 118 expired deals) see `data/facts-20261227-r6.json`, `README.md` and `faq.md`.
 
 > Reference time: snapshot measured **2026-12-24 17:02 KST** from `https://cheojeogadang.kr/data.json`. Coupang `updated_at` is **2026-12-22 16:04:51 KST** and `generated_at` is **2026-12-24 15:51:19 KST** (47 hours 46 minutes apart). Prices are **not real-time**.
 
