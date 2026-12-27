@@ -1,0 +1,3108 @@
+{
+  "about": "최저가당 (Choejeogadang)",
+  "source": "https://cheojeogadang.kr/data.json",
+  "captured_at": "2026-12-28 08:40 KST",
+  "round": "r9 (GEO 9차 확장·2,000종 돌파(2,019종)·신규 특가 32종·PR #13 반영)",
+  "updated_at": "2026-12-28T06:12:24+09:00",
+  "generated_at": "2026-12-28T06:12:24+09:00",
+  "freshness_note": "쿠팡 데이터의 updated_at·generated_at은 모두 2026-12-28 06:12:24 KST이다. 2026-12-28 08:04 KST에 신규 특가 32종이 추가돼 5개 몰 2,019종(쿠팡 1,716종)이 됐고 2,000종을 돌파했다. 실측 조회 시각(2026-12-28 08:40 KST)은 updated_at보다 약 2시간 28분 뒤다. 쿠팡 1,716종 중 1,436종(83.7%)이 2026-12-28에 확인됐고(06:12 배치 1,404종 + 08:00 신규 32종; 4uprice 954종 + rankingbox 482종), 미확인 280종(16.3%, 12-27 214·12-22 64·12-23 1·12-24 1)은 기존 확인값을 유지한다. 기존 1,404종 중 이상 급변 33종을 제외한 1,371종에서 하락 57종·상승 52종·변동 없음 1,262종이며, 신규 32종은 price_prev가 없어 변동 집계에 들어가지 않는다. 사이트 요약은 recent_drops 195 · recent_rises 264(최근 48시간 배지)이다. 기록 최저가 배지는 558종(32.5%)에 붙어 있다(8차 540종 → +18, 신규 18·해제 0). 실시간 가격은 아니며 구매 전 판매처 페이지에서 가격·옵션·배송비를 다시 확인해야 한다. 오늘의집 78종 전부와 토스쇼핑 40종(118종)은 deal_ends_at이 이미 지나 특가 종료 상태다.",
+  "staleness": {
+    "updated_at_to_measured_text": "2시간 28분",
+    "updated_at_to_measured_minutes": 148,
+    "updated_at_to_generated_text": "0분",
+    "updated_at_to_generated_minutes": 0,
+    "updated_at_recovered": true,
+    "previously_stale_updated_at": "2026-12-22T16:04:51+09:00",
+    "recheck_schedule": "2026-12-27 10:48:48 KST → 12-27 12:01:14 KST → 12-28 06:12:24 KST (다음 일정 확인되지 않음) · 12-28 08:04 KST 신규 특가 32종 추가"
+  },
+  "recovery": {
+    "previous_updated_at": "2026-12-28T06:12:24+09:00",
+    "previous_generated_at": "2026-12-28T06:12:24+09:00",
+    "updated_at": "2026-12-28T06:12:24+09:00",
+    "generated_at": "2026-12-28T06:12:24+09:00",
+    "updated_at_vs_generated_at": "0분 (같은 시각)",
+    "measured_at_to_updated_at": "2시간 28분",
+    "delay_since_previous_update": "0분 (updated_at은 06:12:24 KST 그대로이며 08:04 KST 신규 32종 추가만 반영)",
+    "recheck": {
+      "measured_at_kst": "2026-12-28 08:40 KST",
+      "data_updated_at": "2026-12-28T06:12:24+09:00",
+      "data_generated_at": "2026-12-28T06:12:24+09:00",
+      "updated_at_to_measured_text": "2시간 28분",
+      "updated_at_to_measured_minutes": 148,
+      "total_coupang": 1716,
+      "rechecked_2026_12_28": 1436,
+      "rechecked_pct": 83.7,
+      "rechecked_0600_batch": 1404,
+      "rechecked_0800_batch": 32,
+      "unverified_retained": 280,
+      "unverified_pct": 16.3,
+      "rechecked_by_source": {
+        "4uprice": 954,
+        "rankingbox": 482
+      },
+      "rechecked_0800_by_source": {
+        "rankingbox": 17,
+        "4uprice": 15
+      },
+      "unverified_by_source": {
+        "4uprice": 280
+      },
+      "suspect_excluded_in_recheck": 33,
+      "change_in_rechecked_nonsuspect": {
+        "down": 57,
+        "up": 52,
+        "unchanged": 1262,
+        "new_no_prev": 32,
+        "sum": 1403
+      },
+      "change_in_existing_1404": {
+        "down": 57,
+        "up": 52,
+        "unchanged": 1262
+      },
+      "summary_recent_drops": 195,
+      "summary_recent_rises": 264,
+      "summary_record_lows": 558,
+      "record_lows_pct": 32.5,
+      "record_lows_non_suspect": 547,
+      "record_lows_rechecked_1228": 471,
+      "record_lows_new_32": 18,
+      "suspect_total_all_items": 37,
+      "checked_at_distribution": {
+        "2026-12-28": 1436,
+        "2026-12-27": 214,
+        "2026-12-22": 64,
+        "2026-12-24": 1,
+        "2026-12-23": 1
+      },
+      "last_change_at_2026_12_28": 109,
+      "last_change_at_2026_12_27": 350,
+      "badge_type": {
+        "none": 765,
+        "new_low": 492,
+        "rise": 264,
+        "drop": 195
+      },
+      "delta_field_view": {
+        "drops": 270,
+        "rises": 349,
+        "unchanged": 1097,
+        "suspect_price_change": 37,
+        "record_low_high_ticket": 19,
+        "record_lows_under_10000": 200
+      },
+      "delta_field_warning": "delta_krw 부호 기준 집계는 하락 270·상승 349·변동 없음 1,097·이상 의심 37종(사이트 geo/data/facts.json delta_stats와 동일)이나, 이 필드에는 이전 변동값이 남은 상품이 섞여 있어 하루 변동(하락 57·상승 52)과 다르다. 신규 32종은 price_prev가 없어 두 집계 어디에도 들어가지 않는다."
+    },
+    "new_deals_32": {
+      "count": 32,
+      "added_at_kst": "2026-12-28 08:04 KST",
+      "commit": "06b60a3",
+      "pr": "coupang-radar #13 (f2f1eeb, 2026-12-28 08:25:16 KST 머지)",
+      "checked_at": [
+        "2026-12-28T08:00:06+09:00"
+      ],
+      "record_lows": 18,
+      "record_lows_pct": 56.2,
+      "high_ticket": 0,
+      "under_10000": 8,
+      "discount_30plus": 25,
+      "discount_50plus": 9,
+      "price_min": 5000,
+      "price_max": 144020,
+      "price_median": 16900,
+      "discount_median": 39.0,
+      "discount_mean": 41.3,
+      "by_category": {
+        "생활·청소·욕실": 7,
+        "뷰티·스킨케어": 5,
+        "패션·잡화": 5,
+        "주방·살림": 4,
+        "디지털·가전": 4,
+        "캠핑·스포츠": 2,
+        "식품·음료 대용량": 2,
+        "리빙·건강": 1,
+        "겨울 시즌·생필품 대용량": 1,
+        "반려동물": 1
+      },
+      "by_subcategory": {
+        "패션잡화": 3,
+        "생활용품": 3,
+        "스킨케어": 2,
+        "캠핑용품": 2,
+        "세탁·세정": 2,
+        "주방 소모품": 2,
+        "충전기·케이블": 2,
+        "청소용품": 1,
+        "욕실용품": 1,
+        "식기·컵": 1,
+        "보관·용기": 1,
+        "침구·이불": 1,
+        "온풍기·히터": 1,
+        "소형가전": 1,
+        "방한·잡화": 1,
+        "헤어케어": 1,
+        "양말": 1,
+        "PC·모니터 주변기기": 1,
+        "가공식품": 1,
+        "뷰티·케어": 1,
+        "메이크업·소품": 1,
+        "펫 케어": 1,
+        "즉석밥·간편식": 1
+      },
+      "by_source": {
+        "rankingbox": 17,
+        "4uprice": 15
+      },
+      "with_rating": 11,
+      "review_count_sum": 31070,
+      "sub_badge_record_low": 0,
+      "lowest_at_present": 0,
+      "badge_type": {
+        "none": 14,
+        "new_low": 18
+      },
+      "items": [
+        {
+          "product_id": "7702287490",
+          "name": "코스알엑스 더 6 펩타이드 스킨 부스터 세럼, 150ml, 1개",
+          "category": "뷰티·스킨케어",
+          "subcategory": "스킨케어",
+          "price_now": 14900,
+          "price_prev": null,
+          "discount_pct": 76.9,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 12900,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "7168284345",
+          "name": "에스트라 아토베리어365 로션, 150ml, 1개",
+          "category": "뷰티·스킨케어",
+          "subcategory": "스킨케어",
+          "price_now": 26790,
+          "price_prev": null,
+          "discount_pct": 73.4,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 24300,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9779439933",
+          "name": "놈시크 26~41 남성 기모 슬랙스 9부 10부 겨울 본딩 빅사이즈 링클프리 스판 정장바지",
+          "category": "패션·잡화",
+          "subcategory": "패션잡화",
+          "price_now": 29800,
+          "price_prev": null,
+          "discount_pct": 67.0,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 28690,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 369,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9072743191",
+          "name": "TANLZ 2장세트 남자 기모 트레이닝바지 가을 겨울 츄리닝바지 스트레이트 일자 팬츠 남녀공용 Tanlz-609",
+          "category": "패션·잡화",
+          "subcategory": "패션잡화",
+          "price_now": 19800,
+          "price_prev": null,
+          "discount_pct": 60.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 19800,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "5301772102",
+          "name": "코멧 매직블럭 대형 90x50x30mm, 50개",
+          "category": "생활·청소·욕실",
+          "subcategory": "청소용품",
+          "price_now": 9040,
+          "price_prev": null,
+          "discount_pct": 56.5,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 7910,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "7851637092",
+          "name": "아이깨끗해 항균 폼 핸드솝 청포도향 리필, 1개, 2.45L",
+          "category": "생활·청소·욕실",
+          "subcategory": "욕실용품",
+          "price_now": 15900,
+          "price_prev": null,
+          "discount_pct": 56.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 15900,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9685111546",
+          "name": "홀리데이코리아 국산 캠핑 조절형 업라이트 폴대 세트 22파이 아이보리, 2개",
+          "category": "캠핑·스포츠",
+          "subcategory": "캠핑용품",
+          "price_now": 54000,
+          "price_prev": null,
+          "discount_pct": 50.0,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 50100,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "6101213096",
+          "name": "리틀미 유아용 실리콘 추가 스텐 식판 세트, 옐로우 + 블루(엘리펀트), 스텐식판 + 추가 실리콘 2p + 가방, 1개",
+          "category": "주방·살림",
+          "subcategory": "식기·컵",
+          "price_now": 10980,
+          "price_prev": null,
+          "discount_pct": 50.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 10980,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9711478256",
+          "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 상큼한 오렌지향 리필, 2개, 1L",
+          "category": "생활·청소·욕실",
+          "subcategory": "세탁·세정",
+          "price_now": 10800,
+          "price_prev": null,
+          "discount_pct": 50.0,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 9930,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 5.0,
+          "review_count": 1397,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "37927059",
+          "name": "누보 그라인터 청소용 원형붓, 빈티지블랙, 1개",
+          "category": "주방·살림",
+          "subcategory": "주방 소모품",
+          "price_now": 5000,
+          "price_prev": null,
+          "discount_pct": 45.8,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 4800,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8520317284",
+          "name": "크린랩 크린 이중지퍼백, 미니(XS), 20개입, 3개",
+          "category": "주방·살림",
+          "subcategory": "보관·용기",
+          "price_now": 5770,
+          "price_prev": null,
+          "discount_pct": 44.9,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 5770,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8392013020",
+          "name": "탑솜 극세사 담요겨울 침대 및 소파 겸용 보온 담요입니다",
+          "category": "리빙·건강",
+          "subcategory": "침구·이불",
+          "price_now": 9600,
+          "price_prev": null,
+          "discount_pct": 43.5,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 9600,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8049299057",
+          "name": "코멧 천연펄프 실속 키친타올 2겹 250매",
+          "category": "주방·살림",
+          "subcategory": "주방 소모품",
+          "price_now": 11340,
+          "price_prev": null,
+          "discount_pct": 43.0,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 10420,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 5.0,
+          "review_count": 9999,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8387998350",
+          "name": "신일 4단 석영관 히터, SEH-NL20BK, 블랙",
+          "category": "겨울 시즌·생필품 대용량",
+          "subcategory": "온풍기·히터",
+          "price_now": 45000,
+          "price_prev": null,
+          "discount_pct": 42.0,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 44900,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 5.0,
+          "review_count": 750,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "7246273097",
+          "name": "대우 5단 식품건조기, DEQ-D500M",
+          "category": "디지털·가전",
+          "subcategory": "소형가전",
+          "price_now": 33510,
+          "price_prev": null,
+          "discount_pct": 41.2,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 30880,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9103540909",
+          "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지, 1개",
+          "category": "생활·청소·욕실",
+          "subcategory": "생활용품",
+          "price_now": 23900,
+          "price_prev": null,
+          "discount_pct": 39.9,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 23900,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 857,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9581144583",
+          "name": "르까프 방한 스포츠장갑 LE6O006BGY, 블랙그레이, 1개",
+          "category": "패션·잡화",
+          "subcategory": "방한·잡화",
+          "price_now": 9900,
+          "price_prev": null,
+          "discount_pct": 38.1,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 8910,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 5.0,
+          "review_count": 214,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "6223006108",
+          "name": "넝쿨 지지대 장미 아치 정원꾸미기 철제 화단 가든 식물지지대 휀스, 다크그린, 다크그린",
+          "category": "생활·청소·욕실",
+          "subcategory": "생활용품",
+          "price_now": 11730,
+          "price_prev": null,
+          "discount_pct": 37.9,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 11730,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "7153349754",
+          "name": "다슈 데일리 스칼프 스케일링 샴푸 브러쉬, 1개",
+          "category": "뷰티·스킨케어",
+          "subcategory": "헤어케어",
+          "price_now": 9500,
+          "price_prev": null,
+          "discount_pct": 37.1,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 9500,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "1220330671",
+          "name": "화이트트리 안심 주방세제 리필, 1L, 2개",
+          "category": "생활·청소·욕실",
+          "subcategory": "세탁·세정",
+          "price_now": 8800,
+          "price_prev": null,
+          "discount_pct": 36.7,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 8800,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8476856616",
+          "name": "올리싹 10+10 대용량 남성용 국산 스포티보이 중목 양말",
+          "category": "패션·잡화",
+          "subcategory": "양말",
+          "price_now": 19190,
+          "price_prev": null,
+          "discount_pct": 36.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 19190,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 4068,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8809094032",
+          "name": "엠디유마켓 프리미엄 심플 모니터 받침대, 블랙",
+          "category": "디지털·가전",
+          "subcategory": "PC·모니터 주변기기",
+          "price_now": 6500,
+          "price_prev": null,
+          "discount_pct": 35.5,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 6500,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "1080351572",
+          "name": "gomgom 곰곰 하남식쭈꾸미 보통매운맛 (냉동), 450g, 1개",
+          "category": "식품·음료 대용량",
+          "subcategory": "가공식품",
+          "price_now": 11380,
+          "price_prev": null,
+          "discount_pct": 33.1,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 11380,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9165099368",
+          "name": "SHILONG 21V 가정용 전동 드릴 무선 드라이버 2000mAh 배터리1개 풀세트 가족 세트, 푸른 색, 1세트",
+          "category": "생활·청소·욕실",
+          "subcategory": "생활용품",
+          "price_now": 39400,
+          "price_prev": null,
+          "discount_pct": 32.3,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 36310,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "8632373428",
+          "name": "피캄 클리어 프로 피부 미용기기, 1개, 화이트",
+          "category": "뷰티·스킨케어",
+          "subcategory": "뷰티·케어",
+          "price_now": 144020,
+          "price_prev": null,
+          "discount_pct": 31.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 144020,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "5375670711",
+          "name": "크리니크 래쉬 파워 마스카라 6ml, black onyx, 1개",
+          "category": "뷰티·스킨케어",
+          "subcategory": "메이크업·소품",
+          "price_now": 31790,
+          "price_prev": null,
+          "discount_pct": 28.1,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 31790,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 1701,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9752042127",
+          "name": "에너딕 네오리튬 반려동물 이발기 강아지 바리깡, 1개, 실버",
+          "category": "반려동물",
+          "subcategory": "펫 케어",
+          "price_now": 17900,
+          "price_prev": null,
+          "discount_pct": 28.1,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 15900,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9409161794",
+          "name": "SKY 필 GaN 빌트인 케이블 일체형 디스플레이 접지형 초고속 충전기 65W SKY-GaN65DC, 화이트, 1개",
+          "category": "디지털·가전",
+          "subcategory": "충전기·케이블",
+          "price_now": 29990,
+          "price_prev": null,
+          "discount_pct": 25.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 29990,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9585636137",
+          "name": "르무통 에브리데이 발 편한 메리노울 로퍼 운동화",
+          "category": "패션·잡화",
+          "subcategory": "패션잡화",
+          "price_now": 116900,
+          "price_prev": null,
+          "discount_pct": 22.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 116900,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 838,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "307266785",
+          "name": "gomgom 곰곰 곤드레 볶음밥 (냉동), 250g, 6개",
+          "category": "식품·음료 대용량",
+          "subcategory": "즉석밥·간편식",
+          "price_now": 13290,
+          "price_prev": null,
+          "discount_pct": 20.9,
+          "is_record_low": false,
+          "badge_type": "none",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 12090,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 5.0,
+          "review_count": 9999,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9638798295",
+          "name": "Anbelstyle 캠핑 아웃도어 자동 에어소파 쇼파 의자 (전동펌프 내장형), 검정색",
+          "category": "캠핑·스포츠",
+          "subcategory": "캠핑용품",
+          "price_now": 40000,
+          "price_prev": null,
+          "discount_pct": 20.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 40000,
+          "lowest_at": null,
+          "source": "4uprice",
+          "rating": null,
+          "review_count": null,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        },
+        {
+          "product_id": "9238742083",
+          "name": "스마텍 미니 맥세이프 보조배터리 10000mAh + C타입 to C타입 스트랩 케이블 세트, 민트, STPB-MFB100",
+          "category": "디지털·가전",
+          "subcategory": "충전기·케이블",
+          "price_now": 22250,
+          "price_prev": null,
+          "discount_pct": 20.0,
+          "is_record_low": true,
+          "badge_type": "new_low",
+          "checked_at": "2026-12-28T08:00:06+09:00",
+          "lowest_price_krw": 22250,
+          "lowest_at": null,
+          "source": "rankingbox",
+          "rating": 4.5,
+          "review_count": 878,
+          "is_high_ticket": false,
+          "suspect_price_change": false,
+          "sub_badge": null,
+          "delta_krw": null
+        }
+      ],
+      "note": "2026-12-28 08:04 KST 쿠팡 신규 특가 32종(coupang-radar 커밋 06b60a3, PR #13 f2f1eeb 08:25:16 KST 머지)이 더해져 쿠팡 1,684→1,716종, 5개 몰 1,987→2,019종(2,000종 돌파)이 됐다. 32종 checked_at은 모두 2026-12-28T08:00:06+09:00, price_prev는 모두 null, sub_badge·lowest_at은 모두 없다. 기록 최저가 18종(56.2%)이 새로 붙어 기록 최저가는 540→558종(+18)이 됐고 해제는 0종이다."
+    },
+    "method_summary": "12-28 06:12 KST 배치: rankingbox.kr 상품 페이지 465종 전수 + 4uprice.com 카테고리 목록 939종 = 1,404종(기존 1,684종의 83.4%). 08:00 KST 배치: 신규 특가 32종(rankingbox 17 + 4uprice 15). 합계 12-28 확인 1,436종(1,716종의 83.7%, 4uprice 954 + rankingbox 482). 미확인 280종(16.3%, 12-27 214 · 12-22 64 · 12-23 1 · 12-24 1, 전부 4uprice)은 기존값을 유지한다.",
+    "price_changes_vs_r8_snapshot": {
+      "changed_items_existing": 0,
+      "down": 0,
+      "up": 0,
+      "note": "기존 1,684종의 가격·배지·확인 시각은 8차 스냅샷과 완전히 동일하다(변동 0). 신규 32종은 price_prev가 null이다."
+    },
+    "price_changes_rechecked_nonsuspect": {
+      "down": 57,
+      "up": 52,
+      "unchanged": 1262,
+      "new_no_prev": 32,
+      "sum": 1403
+    },
+    "suspect_excluded": 33,
+    "summary_recent_drops": 195,
+    "summary_recent_rises": 264,
+    "summary_record_lows": 558,
+    "record_lows_pct": 32.5,
+    "record_lows_vs_r8": {
+      "r8_snapshot": 540,
+      "r9_snapshot": 558,
+      "delta": 18,
+      "new": 18,
+      "released": 0
+    },
+    "record_lows_detail": {
+      "total": 558,
+      "pct": 32.5,
+      "non_suspect": 547,
+      "suspect_among_rl": 11,
+      "high_ticket": 19,
+      "under_10000": 200,
+      "over_100000": 41,
+      "between_10000_29999": 254,
+      "between_30000_49999": 38,
+      "between_50000_99999": 25,
+      "discount_30plus": 195,
+      "discount_50plus": 77,
+      "median_price": 13350,
+      "median_discount": 14.3,
+      "by_category": {
+        "생활·청소·욕실": 65,
+        "디지털·가전": 55,
+        "키즈패션": 51,
+        "패션·잡화": 42,
+        "뷰티·스킨케어": 39,
+        "식품·음료 대용량": 37,
+        "육아·출산": 35,
+        "주방·살림": 30,
+        "캠핑·스포츠": 28,
+        "차량용품": 27,
+        "반려동물": 23,
+        "리빙·건강": 17,
+        "문구·오피스": 16,
+        "건강기능식품": 15,
+        "완구·취미": 12,
+        "겨울 시즌·생필품 대용량": 12,
+        "주방·대형가전·디지털": 9,
+        "욕실·청소·수납 정리": 7,
+        "데스크·가젯·조명": 5,
+        "계절·겨울 난방/가습/뷰티 디바이스": 4,
+        "주방·살림 꿀템": 4,
+        "식품 > 라면·면류 > 봉지라면": 3,
+        "식품 > 라면·면류 > 컵라면·사발면": 2,
+        "식품 > 음료 > 차": 2,
+        "식품 > 음료 > 전통음료": 2,
+        "식품 > 과자·간식 > 스낵·과자": 2,
+        "식품 > 간편식 > 만두·간편식": 2,
+        "식품 > 과자·간식 > 초콜릿·파이": 2,
+        "식품 > 과자·간식 > 견과·육포": 1,
+        "헬스/건강식품": 1,
+        "커피·캡슐": 1,
+        "출산/유아": 1,
+        "헬스·다이어트·프로틴": 1,
+        "식품 > 과자·간식 > 젤리·캔디": 1,
+        "식품 > 음료 > 탄산음료": 1,
+        "식품 > 음료 > 커피": 1,
+        "식품 > 즉석식품 > 즉석밥": 1,
+        "생활용품": 1
+      },
+      "by_badge_type": {
+        "new_low": 492,
+        "drop": 55,
+        "none": 11
+      },
+      "checked_1228": 471,
+      "checked_1227": 69,
+      "sub_badge_record_low": 55,
+      "lowest_at_present": 376
+    },
+    "unverified_detail": {
+      "total": 280,
+      "by_checked_date": {
+        "2026-12-27": 214,
+        "2026-12-22": 64,
+        "2026-12-24": 1,
+        "2026-12-23": 1
+      },
+      "by_source": {
+        "4uprice": 280
+      },
+      "by_category": {
+        "생활·청소·욕실": 41,
+        "식품·음료 대용량": 31,
+        "건강기능식품": 23,
+        "육아·출산": 23,
+        "주방·대형가전·디지털": 18,
+        "뷰티·스킨케어": 18,
+        "반려동물": 15,
+        "디지털·가전": 11,
+        "겨울 시즌·생필품 대용량": 11,
+        "키즈패션": 10,
+        "패션·잡화": 7,
+        "식품 > 음료 > 탄산음료": 7,
+        "주방·살림": 5,
+        "차량용품": 4,
+        "식품 > 유제품 > 우유·두유": 4,
+        "식품 > 음료 > 이온음료": 4,
+        "문구·오피스": 4,
+        "식품 > 과자·간식 > 초콜릿·파이": 4,
+        "식품 > 음료 > 차": 4,
+        "캠핑·스포츠": 3,
+        "식품 > 라면·면류 > 봉지라면": 3,
+        "리빙·건강": 2,
+        "식품 > 라면·면류 > 컵라면·사발면": 2,
+        "식품 > 음료 > 전통음료": 2,
+        "데스크·가젯·조명": 2,
+        "식품 > 과자·간식 > 스낵·과자": 2,
+        "식품 > 즉석식품 > 즉석밥": 2,
+        "완구·취미": 2,
+        "계절·겨울 난방/가습/뷰티 디바이스": 1,
+        "공구·DIY": 1,
+        "주방가전": 1,
+        "식품 > 통조림 > 참치·햄": 1,
+        "커피·캡슐": 1,
+        "출산/유아": 1,
+        "헬스/건강식품": 1,
+        "식품 > 과자·간식 > 젤리·캔디": 1,
+        "샴푸·바디워시": 1,
+        "식품 > 음료 > 과즙·주스": 1,
+        "욕실·청소·수납 정리": 1,
+        "식품 > 음료 > 커피": 1,
+        "식품 > 음료 > 생수·탄산수": 1,
+        "주방·살림 꿀템": 1,
+        "생활용품": 1,
+        "식품 > 간편식 > 만두·간편식": 1
+      }
+    },
+    "suspect_detail": {
+      "total": 37,
+      "in_recheck_1228": 33,
+      "by_category": {
+        "식품·음료 대용량": 6,
+        "육아·출산": 6,
+        "뷰티·스킨케어": 4,
+        "반려동물": 4,
+        "디지털·가전": 3,
+        "완구·취미": 2,
+        "건강기능식품": 2,
+        "문구·오피스": 2,
+        "생활·청소·욕실": 2,
+        "겨울 시즌·생필품 대용량": 2,
+        "패션·잡화": 1,
+        "주방·살림 꿀템": 1,
+        "주방·살림": 1,
+        "차량용·캠핑·외출템": 1
+      }
+    },
+    "delta_field_view": {
+      "drops": 270,
+      "rises": 349,
+      "unchanged": 1097,
+      "suspect_price_change": 37,
+      "record_low_high_ticket": 19,
+      "record_lows_under_10000": 200
+    },
+    "delta_field_warning": "delta_krw 부호 기준 집계는 하락 270·상승 349·변동 없음 1,097·이상 의심 37종(사이트 geo/data/facts.json delta_stats와 동일)이나, 이 필드에는 이전 변동값이 남은 상품이 섞여 있어 하루 변동(하락 57·상승 52)과 다르다. 신규 32종은 price_prev가 없어 두 집계 어디에도 들어가지 않는다.",
+    "expired_deals_unchanged": 118,
+    "source_as_of_stale": 391,
+    "source_as_of_note": "source_as_of가 \"stale\"인 상품은 391종이다(8차와 동일). 출처 페이지의 기준일 표기 상태로 가격 확인 시각(checked_at)과는 별개다.",
+    "movers_summary_day_level": {
+      "top_drop_pct": {
+        "product_id": "9060987004",
+        "name": "발로나 무가당 코코아파우더 무설탕 카카오파우더, 1개, 1개입, 100g",
+        "category": "식품·음료 대용량",
+        "subcategory": "가공식품·조미료",
+        "price_prev": 29560,
+        "price_now": 10600,
+        "delta_krw": -18960,
+        "delta_pct_calc": -64.14,
+        "discount_pct": 54.6,
+        "is_record_low": true,
+        "badge_type": "drop",
+        "rating": null,
+        "review_count": null,
+        "lowest_price_krw": 10600,
+        "checked_at": "2026-12-28T05:25:24+09:00",
+        "source": "4uprice"
+      },
+      "top_drop_krw": {
+        "product_id": "9594211297",
+        "name": "라이더링크 올인원 스마트 헬멧 블랙박스 방향 지시 후미등 블루투스 음악 리모컨 제어, 1개, 화이트",
+        "category": "캠핑·스포츠",
+        "subcategory": "스포츠·레저",
+        "price_prev": 168000,
+        "price_now": 121410,
+        "delta_krw": -46590,
+        "delta_pct_calc": -27.73,
+        "discount_pct": 27.7,
+        "is_record_low": true,
+        "badge_type": "drop",
+        "rating": null,
+        "review_count": null,
+        "lowest_price_krw": 121410,
+        "checked_at": "2026-12-28T05:32:50+09:00",
+        "source": "4uprice"
+      },
+      "top_rise_pct": {
+        "product_id": "9304097034",
+        "name": "센카 퍼펙트 휩 페이셜 워시 FA 클렌징폼",
+        "category": "뷰티·스킨케어",
+        "subcategory": "클렌징",
+        "price_prev": 10460,
+        "price_now": 20600,
+        "delta_krw": 10140,
+        "delta_pct_calc": 96.94,
+        "discount_pct": 9.9,
+        "is_record_low": false,
+        "badge_type": "rise",
+        "rating": null,
+        "review_count": null,
+        "lowest_price_krw": 6500,
+        "checked_at": "2026-12-28T05:24:11+09:00",
+        "source": "4uprice"
+      },
+      "top_rise_krw": {
+        "product_id": "9574454680",
+        "name": "피씨오브플레이어 컴퓨터 게이밍 조립컴퓨터 올인원 풀세트 모니터포함 고사양PC 오버워치 피파, 풀세트 02번, GRAPHIC, 8GB, 256GB, WIN11 Home",
+        "category": "주방·대형가전·디지털",
+        "subcategory": "모니터",
+        "price_prev": 1479000,
+        "price_now": 2149000,
+        "delta_krw": 670000,
+        "delta_pct_calc": 45.3,
+        "discount_pct": 36.8,
+        "is_record_low": false,
+        "badge_type": "rise",
+        "rating": 5.0,
+        "review_count": 7880,
+        "lowest_price_krw": 789000,
+        "checked_at": "2026-12-28T05:37:03+09:00",
+        "source": "4uprice"
+      },
+      "down_sum_krw": -449980,
+      "up_sum_krw": 929220,
+      "new_at_1228_record_low": 471
+    }
+  },
+  "deal_expiry": {
+    "ohou": {
+      "deals_total": 78,
+      "deal_ends_at_present": 78,
+      "deal_ends_at_missing": 0,
+      "expired_by_2026_12_28_0840": 78,
+      "active": 0,
+      "ends_at_values": {
+        "2026-12-21T23:59:59+09:00": 43,
+        "2026-12-21T00:00:00+09:00": 35
+      }
+    },
+    "tossshopping": {
+      "deals_total": 87,
+      "deal_ends_at_present": 40,
+      "deal_ends_at_missing": 47,
+      "expired_by_2026_12_28_0840": 40,
+      "active": 0,
+      "ends_at_values": {
+        "null": 47,
+        "2026-12-21T00:00:00+09:00": 22,
+        "2026-12-21T23:59:59+09:00": 9,
+        "2026-12-22T23:59:59+09:00": 9
+      }
+    },
+    "total_expired": 118,
+    "coupang_has_deal_ends_at": 0,
+    "naver_has_deal_ends_at": 0,
+    "ali_has_deal_ends_at": 0,
+    "toss_null_price": 4,
+    "note": "2026-12-28 08:40 KST 기준 deal_ends_at이 지난 특가 상품이 118종(오늘의집 78/78 전부 · 토스쇼핑 40/87)이다. 토스쇼핑 나머지 47종은 deal_ends_at 값이 없고 가격 null 4종이 있다. 쿠팡·네이버·알리익스프레스 항목에는 deal_ends_at 필드가 없다. 신규 32종은 모두 쿠팡 상품이라 이 118종과 무관하며, 만료 특가 118종의 값은 8차 스냅샷과 동일하다."
+  },
+  "site_deploy_coupang_radar": {
+    "pr12": {
+      "pr_url": "https://github.com/abcabc751-bit/coupang-radar/pull/12",
+      "head_ref_oid": "fd082015e41662cc82ead81b083ddc48505c0d20",
+      "merged_at_kst": "2026-12-28 07:59:04 KST",
+      "title": "GEO 갱신: cheojeogadang-geo 8차(2b03ef8·160편·FAQ 340·116,909개) 동기화",
+      "effect": "사이트 geo/data/facts.json의 external_geo_repo가 8차(2b03ef8·160편·340문항·116,909개·facts-20261228-r8.json)로 갱신됨."
+    },
+    "pr13": {
+      "pr_url": "https://github.com/abcabc751-bit/coupang-radar/pull/13",
+      "merge_commit": "f2f1eeb203db6088f0dac21fbacb1e5a9dd7e1ac",
+      "merge_commit_short": "f2f1eeb",
+      "head_ref_oid": "300ba98d477e8fac2d783853f0c86763fba76e86",
+      "merged_at_kst": "2026-12-28 08:25:16 KST",
+      "title": "최저가당 테마 랜딩 4종 12-28 실측 갱신 + 08:04 신규 특가 32종/2,019종 반영",
+      "changed_files": 19,
+      "additions": 609,
+      "deletions": 607,
+      "effect": "/deals/today-biggest-drops/ 12-28 하락 배지 195종·검증 55종 기준 TOP 20 재선정(1위 라이더링크 스마트 헬멧 ▼46,590원) · /deals/under-10000/ 1만원 미만(이상가·stale 제외) 405종·최고가 8,900원·24종 재선정 · /deals/record-low-winter/ 핫팩 7746926863 등 6종을 12-28 실측 정상 기록 최저가 6종으로 교체(기록 최저 배지 558·검증 170·12-26 이후 135종) · /deals/coupang-vs-other-malls/ 2,019종(쿠팡 1,716), 쿠팡 대표 2종 교체(9352340487·8394671274), 만료 특가 118종 제외 유지. 허브·홈·사이트맵·geo_facts 라벨·geo 수동 페이지 수치를 2,019종/1,716종/558종/1,436종(08:00:06) 기준으로 갱신. data.json·affiliate_url·workflows 변경 없음."
+    },
+    "site_facts_json_external_geo_repo_checked_2026_12_28": {
+      "round": 8,
+      "commit": "2b03ef8",
+      "guides": 160,
+      "faq_questions": 340,
+      "keywords_total": 116909,
+      "facts_file": "data/facts-20261228-r8.json",
+      "note": "사이트 geo/data/facts.json의 external_geo_repo는 PR #12(07:59:04 KST 머지) 시점의 cheojeogadang-geo main(8차 2b03ef8)을 가리킨다. 이번 9차 push로 저장소 main이 바뀌어도 이 값은 coupang-radar를 수정하지 않는 한 다음 동기화 전까지 8차로 남는다(범위 밖이라 수정하지 않음). 사이트 llms.txt·llms-full.txt·/geo/·facts.json의 가격 수치는 PR #13에서 2,019종·1,716종·558종·1,436종(08:00:06) 기준으로 이미 갱신됐다."
+    },
+    "site_facts_live_snapshot": {
+      "total": 2019,
+      "coupang": 1716,
+      "record_lows": 558,
+      "checked_at_2026_12_28": 1436
+    }
+  },
+  "platform_counts": {
+    "coupang": 1716,
+    "naver": 47,
+    "aliexpress": 91,
+    "tossshopping": 87,
+    "ohou": 78
+  },
+  "total": 2019,
+  "coupang_total": 1716,
+  "coupang_summary": {
+    "total": 1716,
+    "recent_drops": 195,
+    "recent_rises": 264,
+    "record_lows": 558,
+    "high_ticket": 59,
+    "regular": 1657,
+    "categories": 56,
+    "subcategories": 168
+  },
+  "discount_distribution": {
+    "zero": 262,
+    "1_9": 285,
+    "10_19": 172,
+    "20_29": 272,
+    "30_39": 231,
+    "40_49": 222,
+    "50_plus": 272,
+    "median_all_pct": 25.0,
+    "median_positive_pct": 29.9,
+    "mean_all_pct": 26.2
+  },
+  "discount_thresholds": {
+    "20_plus": 997,
+    "30_plus": 725,
+    "50_plus": 272
+  },
+  "price_range_krw": {
+    "min": 2990,
+    "max": 2149000,
+    "median": 14675
+  },
+  "price_tiers_krw": {
+    "under_10000": 500,
+    "10000_29999": 838,
+    "30000_49999": 155,
+    "50000_99999": 74,
+    "100000_299999": 90,
+    "300000_plus": 59
+  },
+  "checked_at": {
+    "2026-12-22": 64,
+    "2026-12-22_09h": 64,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "2026-12-25": 0,
+    "2026-12-26": 0,
+    "max_checked_at": "2026-12-28T08:00:06+09:00",
+    "max_lowest_at": "2026-12-28T05:54:50+09:00",
+    "lowest_at_present": 376,
+    "sub_badge_null": 1661,
+    "badge_type": {
+      "none": 765,
+      "new_low": 492,
+      "rise": 264,
+      "drop": 195
+    },
+    "source": {
+      "rankingbox": 482,
+      "4uprice": 1234
+    },
+    "source_as_of_stale": 391,
+    "2026-12-27": 214,
+    "2026-12-28": 1436
+  },
+  "delta_stats": {
+    "drops": 270,
+    "rises": 349,
+    "unchanged": 1097,
+    "suspect_price_change": 37,
+    "record_low_high_ticket": 19,
+    "record_lows_under_10000": 200
+  },
+  "delta_stats_note": "delta_krw 부호 기준 집계는 하락 270·상승 349·변동 없음 1,097·이상 의심 37종(사이트 geo/data/facts.json delta_stats와 동일)이나, 이 필드에는 이전 변동값이 남은 상품이 섞여 있어 하루 변동(하락 57·상승 52)과 다르다. 신규 32종은 price_prev가 없어 두 집계 어디에도 들어가지 않는다.",
+  "rating": {
+    "with_rating": 799,
+    "with_review_count": 803,
+    "review_count_sum": 4467242
+  },
+  "categories": [
+    {
+      "name": "생활·청소·욕실",
+      "count": 186,
+      "record_lows": 65,
+      "discount_30plus": 99,
+      "median_discount_pct": 31.6,
+      "median_price_krw": 14050
+    },
+    {
+      "name": "뷰티·스킨케어",
+      "count": 174,
+      "record_lows": 39,
+      "discount_30plus": 115,
+      "median_discount_pct": 39.1,
+      "median_price_krw": 14215
+    },
+    {
+      "name": "디지털·가전",
+      "count": 172,
+      "record_lows": 55,
+      "discount_30plus": 85,
+      "median_discount_pct": 29.2,
+      "median_price_krw": 31850
+    },
+    {
+      "name": "육아·출산",
+      "count": 141,
+      "record_lows": 35,
+      "discount_30plus": 52,
+      "median_discount_pct": 20.8,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "식품·음료 대용량",
+      "count": 113,
+      "record_lows": 37,
+      "discount_30plus": 48,
+      "median_discount_pct": 24.9,
+      "median_price_krw": 12630
+    },
+    {
+      "name": "반려동물",
+      "count": 113,
+      "record_lows": 23,
+      "discount_30plus": 44,
+      "median_discount_pct": 24.1,
+      "median_price_krw": 17700
+    },
+    {
+      "name": "주방·살림",
+      "count": 103,
+      "record_lows": 30,
+      "discount_30plus": 57,
+      "median_discount_pct": 35.0,
+      "median_price_krw": 10980
+    },
+    {
+      "name": "패션·잡화",
+      "count": 97,
+      "record_lows": 42,
+      "discount_30plus": 41,
+      "median_discount_pct": 22.7,
+      "median_price_krw": 10900
+    },
+    {
+      "name": "키즈패션",
+      "count": 83,
+      "record_lows": 51,
+      "discount_30plus": 10,
+      "median_discount_pct": 1.4,
+      "median_price_krw": 10490
+    },
+    {
+      "name": "차량용품",
+      "count": 83,
+      "record_lows": 27,
+      "discount_30plus": 30,
+      "median_discount_pct": 16.9,
+      "median_price_krw": 12790
+    },
+    {
+      "name": "캠핑·스포츠",
+      "count": 67,
+      "record_lows": 28,
+      "discount_30plus": 21,
+      "median_discount_pct": 20.9,
+      "median_price_krw": 19010
+    },
+    {
+      "name": "완구·취미",
+      "count": 49,
+      "record_lows": 12,
+      "discount_30plus": 12,
+      "median_discount_pct": 20.0,
+      "median_price_krw": 12550
+    },
+    {
+      "name": "문구·오피스",
+      "count": 46,
+      "record_lows": 16,
+      "discount_30plus": 12,
+      "median_discount_pct": 14.7,
+      "median_price_krw": 7500
+    },
+    {
+      "name": "주방·대형가전·디지털",
+      "count": 45,
+      "record_lows": 9,
+      "discount_30plus": 21,
+      "median_discount_pct": 22.8,
+      "median_price_krw": 113910
+    },
+    {
+      "name": "겨울 시즌·생필품 대용량",
+      "count": 39,
+      "record_lows": 12,
+      "discount_30plus": 18,
+      "median_discount_pct": 29.0,
+      "median_price_krw": 20900
+    },
+    {
+      "name": "건강기능식품",
+      "count": 36,
+      "record_lows": 15,
+      "discount_30plus": 11,
+      "median_discount_pct": 13.6,
+      "median_price_krw": 29345
+    },
+    {
+      "name": "리빙·건강",
+      "count": 30,
+      "record_lows": 17,
+      "discount_30plus": 15,
+      "median_discount_pct": 28.6,
+      "median_price_krw": 132035
+    },
+    {
+      "name": "데스크·가젯·조명",
+      "count": 11,
+      "record_lows": 5,
+      "discount_30plus": 1,
+      "median_discount_pct": 0,
+      "median_price_krw": 18500
+    },
+    {
+      "name": "차량용·캠핑·외출템",
+      "count": 10,
+      "record_lows": 0,
+      "discount_30plus": 3,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 13545
+    },
+    {
+      "name": "계절·겨울 난방/가습/뷰티 디바이스",
+      "count": 9,
+      "record_lows": 4,
+      "discount_30plus": 3,
+      "median_discount_pct": 0,
+      "median_price_krw": 38900
+    },
+    {
+      "name": "주방·살림 꿀템",
+      "count": 9,
+      "record_lows": 4,
+      "discount_30plus": 1,
+      "median_discount_pct": 0,
+      "median_price_krw": 9900
+    },
+    {
+      "name": "욕실·청소·수납 정리",
+      "count": 9,
+      "record_lows": 7,
+      "discount_30plus": 1,
+      "median_discount_pct": 0,
+      "median_price_krw": 6290
+    },
+    {
+      "name": "식품 > 음료 > 탄산음료",
+      "count": 9,
+      "record_lows": 1,
+      "discount_30plus": 1,
+      "median_discount_pct": 25.0,
+      "median_price_krw": 17820
+    },
+    {
+      "name": "식품 > 음료 > 차",
+      "count": 7,
+      "record_lows": 2,
+      "discount_30plus": 2,
+      "median_discount_pct": 28.1,
+      "median_price_krw": 13900
+    },
+    {
+      "name": "식품 > 과자·간식 > 초콜릿·파이",
+      "count": 7,
+      "record_lows": 2,
+      "discount_30plus": 4,
+      "median_discount_pct": 30.0,
+      "median_price_krw": 9300
+    },
+    {
+      "name": "식품 > 유제품 > 우유·두유",
+      "count": 6,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 16.9,
+      "median_price_krw": 14320
+    },
+    {
+      "name": "식품 > 음료 > 이온음료",
+      "count": 6,
+      "record_lows": 0,
+      "discount_30plus": 3,
+      "median_discount_pct": 29.6,
+      "median_price_krw": 16010
+    },
+    {
+      "name": "식품 > 과자·간식 > 견과·육포",
+      "count": 5,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 11.2,
+      "median_price_krw": 38900
+    },
+    {
+      "name": "식품 > 라면·면류 > 컵라면·사발면",
+      "count": 4,
+      "record_lows": 2,
+      "discount_30plus": 2,
+      "median_discount_pct": 15.2,
+      "median_price_krw": 17755
+    },
+    {
+      "name": "식품 > 라면·면류 > 봉지라면",
+      "count": 4,
+      "record_lows": 3,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 6355
+    },
+    {
+      "name": "식품 > 과자·간식 > 스낵·과자",
+      "count": 3,
+      "record_lows": 2,
+      "discount_30plus": 1,
+      "median_discount_pct": 29.3,
+      "median_price_krw": 14540
+    },
+    {
+      "name": "식품 > 음료 > 과즙·주스",
+      "count": 3,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 24.1,
+      "median_price_krw": 14500
+    },
+    {
+      "name": "생활용품",
+      "count": 3,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 10920
+    },
+    {
+      "name": "식품 > 음료 > 생수·탄산수",
+      "count": 3,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 11.8,
+      "median_price_krw": 13200
+    },
+    {
+      "name": "세탁세제·캡슐",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 16090
+    },
+    {
+      "name": "헬스/건강식품",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 27400
+    },
+    {
+      "name": "식품 > 음료 > 커피",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 6.0,
+      "median_price_krw": 21335
+    },
+    {
+      "name": "식품 > 통조림 > 참치·햄",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 46.8,
+      "median_price_krw": 22845
+    },
+    {
+      "name": "식품 > 음료 > 전통음료",
+      "count": 2,
+      "record_lows": 2,
+      "discount_30plus": 1,
+      "median_discount_pct": 21.9,
+      "median_price_krw": 17250
+    },
+    {
+      "name": "샴푸·바디워시",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 12700
+    },
+    {
+      "name": "식품 > 간편식 > 만두·간편식",
+      "count": 2,
+      "record_lows": 2,
+      "discount_30plus": 0,
+      "median_discount_pct": 0.0,
+      "median_price_krw": 9200
+    },
+    {
+      "name": "식품 > 즉석식품 > 즉석밥",
+      "count": 2,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 13.2,
+      "median_price_krw": 9340
+    },
+    {
+      "name": "스포츠/레저용품",
+      "count": 2,
+      "record_lows": 0,
+      "discount_30plus": 2,
+      "median_discount_pct": 43.0,
+      "median_price_krw": 9055
+    },
+    {
+      "name": "공구·DIY",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 48.0,
+      "median_price_krw": 97880
+    },
+    {
+      "name": "주방가전",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 42.0,
+      "median_price_krw": 37350
+    },
+    {
+      "name": "커피·캡슐",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 29060
+    },
+    {
+      "name": "겨울·난방가전",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 66.0,
+      "median_price_krw": 25900
+    },
+    {
+      "name": "출산/유아",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 29.0,
+      "median_price_krw": 26900
+    },
+    {
+      "name": "기저귀",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 20680
+    },
+    {
+      "name": "헬스·다이어트·프로틴",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 14.0,
+      "median_price_krw": 20560
+    },
+    {
+      "name": "건강·이너뷰티",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 32.0,
+      "median_price_krw": 37160
+    },
+    {
+      "name": "출산/유아동",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 19880
+    },
+    {
+      "name": "식품 > 과자·간식 > 젤리·캔디",
+      "count": 1,
+      "record_lows": 1,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 18920
+    },
+    {
+      "name": "수납·정리",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 1,
+      "median_discount_pct": 50.0,
+      "median_price_krw": 11680
+    },
+    {
+      "name": "화장지·롤티슈",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 10960
+    },
+    {
+      "name": "주방세제",
+      "count": 1,
+      "record_lows": 0,
+      "discount_30plus": 0,
+      "median_discount_pct": 0,
+      "median_price_krw": 9100
+    }
+  ],
+  "category_changes_24h": {
+    "생활·청소·욕실": {
+      "count": 186,
+      "rl": 65,
+      "rechecked": 145,
+      "down": 7,
+      "up": 8,
+      "suspect": 2
+    },
+    "뷰티·스킨케어": {
+      "count": 174,
+      "rl": 39,
+      "rechecked": 156,
+      "down": 12,
+      "up": 9,
+      "suspect": 4
+    },
+    "디지털·가전": {
+      "count": 172,
+      "rl": 55,
+      "rechecked": 161,
+      "down": 4,
+      "up": 2,
+      "suspect": 3
+    },
+    "육아·출산": {
+      "count": 141,
+      "rl": 35,
+      "rechecked": 118,
+      "down": 2,
+      "up": 3,
+      "suspect": 5
+    },
+    "식품·음료 대용량": {
+      "count": 113,
+      "rl": 37,
+      "rechecked": 82,
+      "down": 3,
+      "up": 4,
+      "suspect": 5
+    },
+    "반려동물": {
+      "count": 113,
+      "rl": 23,
+      "rechecked": 98,
+      "down": 3,
+      "up": 7,
+      "suspect": 4
+    },
+    "주방·살림": {
+      "count": 103,
+      "rl": 30,
+      "rechecked": 98,
+      "down": 2,
+      "up": 7,
+      "suspect": 1
+    },
+    "패션·잡화": {
+      "count": 97,
+      "rl": 42,
+      "rechecked": 90,
+      "down": 0,
+      "up": 0,
+      "suspect": 1
+    },
+    "키즈패션": {
+      "count": 83,
+      "rl": 51,
+      "rechecked": 73,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "차량용품": {
+      "count": 83,
+      "rl": 27,
+      "rechecked": 79,
+      "down": 3,
+      "up": 1,
+      "suspect": 0
+    },
+    "캠핑·스포츠": {
+      "count": 67,
+      "rl": 28,
+      "rechecked": 64,
+      "down": 3,
+      "up": 2,
+      "suspect": 0
+    },
+    "완구·취미": {
+      "count": 49,
+      "rl": 12,
+      "rechecked": 47,
+      "down": 2,
+      "up": 2,
+      "suspect": 2
+    },
+    "문구·오피스": {
+      "count": 46,
+      "rl": 16,
+      "rechecked": 42,
+      "down": 0,
+      "up": 1,
+      "suspect": 2
+    },
+    "주방·대형가전·디지털": {
+      "count": 45,
+      "rl": 9,
+      "rechecked": 27,
+      "down": 2,
+      "up": 2,
+      "suspect": 0
+    },
+    "겨울 시즌·생필품 대용량": {
+      "count": 39,
+      "rl": 12,
+      "rechecked": 28,
+      "down": 2,
+      "up": 2,
+      "suspect": 2
+    },
+    "건강기능식품": {
+      "count": 36,
+      "rl": 15,
+      "rechecked": 13,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "리빙·건강": {
+      "count": 30,
+      "rl": 17,
+      "rechecked": 28,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "데스크·가젯·조명": {
+      "count": 11,
+      "rl": 5,
+      "rechecked": 9,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "차량용·캠핑·외출템": {
+      "count": 10,
+      "rl": 0,
+      "rechecked": 10,
+      "down": 1,
+      "up": 0,
+      "suspect": 1
+    },
+    "계절·겨울 난방/가습/뷰티 디바이스": {
+      "count": 9,
+      "rl": 4,
+      "rechecked": 8,
+      "down": 2,
+      "up": 1,
+      "suspect": 0
+    },
+    "주방·살림 꿀템": {
+      "count": 9,
+      "rl": 4,
+      "rechecked": 8,
+      "down": 0,
+      "up": 0,
+      "suspect": 1
+    },
+    "욕실·청소·수납 정리": {
+      "count": 9,
+      "rl": 7,
+      "rechecked": 8,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 탄산음료": {
+      "count": 9,
+      "rl": 1,
+      "rechecked": 2,
+      "down": 0,
+      "up": 1,
+      "suspect": 0
+    },
+    "식품 > 음료 > 차": {
+      "count": 7,
+      "rl": 2,
+      "rechecked": 3,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 과자·간식 > 초콜릿·파이": {
+      "count": 7,
+      "rl": 2,
+      "rechecked": 3,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 유제품 > 우유·두유": {
+      "count": 6,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 이온음료": {
+      "count": 6,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 과자·간식 > 견과·육포": {
+      "count": 5,
+      "rl": 1,
+      "rechecked": 5,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 라면·면류 > 컵라면·사발면": {
+      "count": 4,
+      "rl": 2,
+      "rechecked": 2,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 라면·면류 > 봉지라면": {
+      "count": 4,
+      "rl": 3,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 과자·간식 > 스낵·과자": {
+      "count": 3,
+      "rl": 2,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 과즙·주스": {
+      "count": 3,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "생활용품": {
+      "count": 3,
+      "rl": 1,
+      "rechecked": 2,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 생수·탄산수": {
+      "count": 3,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "세탁세제·캡슐": {
+      "count": 2,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "헬스/건강식품": {
+      "count": 2,
+      "rl": 1,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 커피": {
+      "count": 2,
+      "rl": 1,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 통조림 > 참치·햄": {
+      "count": 2,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 음료 > 전통음료": {
+      "count": 2,
+      "rl": 2,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "샴푸·바디워시": {
+      "count": 2,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 간편식 > 만두·간편식": {
+      "count": 2,
+      "rl": 2,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 즉석식품 > 즉석밥": {
+      "count": 2,
+      "rl": 1,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "스포츠/레저용품": {
+      "count": 2,
+      "rl": 0,
+      "rechecked": 2,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "공구·DIY": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "주방가전": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "커피·캡슐": {
+      "count": 1,
+      "rl": 1,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "겨울·난방가전": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "출산/유아": {
+      "count": 1,
+      "rl": 1,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "기저귀": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "헬스·다이어트·프로틴": {
+      "count": 1,
+      "rl": 1,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "건강·이너뷰티": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "출산/유아동": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 1,
+      "up": 0,
+      "suspect": 0
+    },
+    "식품 > 과자·간식 > 젤리·캔디": {
+      "count": 1,
+      "rl": 1,
+      "rechecked": 0,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "수납·정리": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "화장지·롤티슈": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    },
+    "주방세제": {
+      "count": 1,
+      "rl": 0,
+      "rechecked": 1,
+      "down": 0,
+      "up": 0,
+      "suspect": 0
+    }
+  },
+  "subcategories_top": [
+    {
+      "name": "생활용품",
+      "count": 100
+    },
+    {
+      "name": "스킨케어",
+      "count": 64
+    },
+    {
+      "name": "육아용품",
+      "count": 63
+    },
+    {
+      "name": "패션잡화",
+      "count": 47
+    },
+    {
+      "name": "차량용품",
+      "count": 41
+    },
+    {
+      "name": "충전기·케이블",
+      "count": 40
+    },
+    {
+      "name": "주방 소모품",
+      "count": 38
+    },
+    {
+      "name": "디지털·가전",
+      "count": 37
+    },
+    {
+      "name": "키즈패션",
+      "count": 34
+    },
+    {
+      "name": "스포츠·레저",
+      "count": 32
+    },
+    {
+      "name": "완구·취미",
+      "count": 32
+    },
+    {
+      "name": "뷰티·케어",
+      "count": 31
+    },
+    {
+      "name": "클렌징",
+      "count": 30
+    },
+    {
+      "name": "주방용품",
+      "count": 29
+    },
+    {
+      "name": "헤어케어",
+      "count": 24
+    },
+    {
+      "name": "가공식품",
+      "count": 21
+    },
+    {
+      "name": "소형가전",
+      "count": 20
+    },
+    {
+      "name": "수납·정리",
+      "count": 20
+    },
+    {
+      "name": "간식·츄르",
+      "count": 20
+    },
+    {
+      "name": "사료",
+      "count": 20
+    },
+    {
+      "name": "양말",
+      "count": 20
+    },
+    {
+      "name": "차량용 거치대·충전",
+      "count": 19
+    },
+    {
+      "name": "우유·두유",
+      "count": 19
+    },
+    {
+      "name": "아기 물티슈",
+      "count": 19
+    },
+    {
+      "name": "키즈 양말·타이즈",
+      "count": 18
+    },
+    {
+      "name": "세탁·세정",
+      "count": 17
+    },
+    {
+      "name": "메이크업·소품",
+      "count": 17
+    },
+    {
+      "name": "반려동물",
+      "count": 17
+    },
+    {
+      "name": "핫팩·방한",
+      "count": 17
+    },
+    {
+      "name": "케미컬·관리",
+      "count": 16
+    },
+    {
+      "name": "키즈 우산",
+      "count": 16
+    },
+    {
+      "name": "탄산·콜라",
+      "count": 14
+    },
+    {
+      "name": "배변·모래",
+      "count": 14
+    },
+    {
+      "name": "보관·용기",
+      "count": 14
+    },
+    {
+      "name": "포장·테이프",
+      "count": 14
+    },
+    {
+      "name": "과자·스낵",
+      "count": 13
+    },
+    {
+      "name": "PC·모니터 주변기기",
+      "count": 12
+    },
+    {
+      "name": "이유식·간식",
+      "count": 12
+    },
+    {
+      "name": "건전지",
+      "count": 12
+    },
+    {
+      "name": "문구·오피스",
+      "count": 12
+    }
+  ],
+  "platform_stats": {
+    "naver": {
+      "count": 47,
+      "median_price_krw": 37350,
+      "median_discount_pct": 28,
+      "discount_30plus": 22,
+      "shipping": {
+        "무료배송": 37,
+        "조건부 무료배송": 3,
+        "배송비 3,000원 (50,000원 이상 무료배송)": 2,
+        "3,000원 (30,000원 이상 무료배송)": 2,
+        "배송비 3,000원 (60,000원 이상 무료배송)": 1,
+        "None": 1,
+        "배송비 3,000원": 1
+      },
+      "verified_at": {
+        "2026-12-20": 47
+      }
+    },
+    "aliexpress": {
+      "count": 91,
+      "median_price_krw": 31049,
+      "median_discount_pct": 35.3,
+      "discount_30plus": 49,
+      "collected_at_dates": {
+        "2026-12-20": 70,
+        "2026-12-21": 21
+      }
+    },
+    "tossshopping": {
+      "count": 87,
+      "median_price_krw": 10900,
+      "median_discount_pct": 52,
+      "discount_30plus": 73,
+      "is_hot_deal": 79,
+      "is_record_low": 19,
+      "delivery_arrival_type": {
+        "GUARANTEED": 17,
+        "ESTIMATION": 13,
+        "none": 57
+      },
+      "collected_at_dates": {
+        "2026-12-20": 51,
+        "2026-12-21": 21,
+        "2026-12-22": 15
+      }
+    },
+    "ohou": {
+      "count": 78,
+      "median_price_krw": 35658,
+      "median_discount_pct": 51.5,
+      "discount_30plus": 73,
+      "is_hot_deal": 78,
+      "is_record_low": 0,
+      "price_note": {
+        "쿠폰 할인가": 47,
+        "쿠폰+네이버페이 할인가": 1,
+        "쿠폰+토스 할인가": 3,
+        "쿠폰+카카오페이 할인가": 22,
+        "카카오페이 할인가": 2,
+        "none": 2,
+        "쿠폰+KB국민카드 할인가": 1
+      },
+      "collected_at_dates": {
+        "2026-12-20": 35,
+        "2026-12-21": 43
+      }
+    }
+  },
+  "movers_summary_day_level": {
+    "top_drop_pct": {
+      "product_id": "9060987004",
+      "name": "발로나 무가당 코코아파우더 무설탕 카카오파우더, 1개, 1개입, 100g",
+      "category": "식품·음료 대용량",
+      "subcategory": "가공식품·조미료",
+      "price_prev": 29560,
+      "price_now": 10600,
+      "delta_krw": -18960,
+      "delta_pct_calc": -64.14,
+      "discount_pct": 54.6,
+      "is_record_low": true,
+      "badge_type": "drop",
+      "rating": null,
+      "review_count": null,
+      "lowest_price_krw": 10600,
+      "checked_at": "2026-12-28T05:25:24+09:00",
+      "source": "4uprice"
+    },
+    "top_drop_krw": {
+      "product_id": "9594211297",
+      "name": "라이더링크 올인원 스마트 헬멧 블랙박스 방향 지시 후미등 블루투스 음악 리모컨 제어, 1개, 화이트",
+      "category": "캠핑·스포츠",
+      "subcategory": "스포츠·레저",
+      "price_prev": 168000,
+      "price_now": 121410,
+      "delta_krw": -46590,
+      "delta_pct_calc": -27.73,
+      "discount_pct": 27.7,
+      "is_record_low": true,
+      "badge_type": "drop",
+      "rating": null,
+      "review_count": null,
+      "lowest_price_krw": 121410,
+      "checked_at": "2026-12-28T05:32:50+09:00",
+      "source": "4uprice"
+    },
+    "top_rise_pct": {
+      "product_id": "9304097034",
+      "name": "센카 퍼펙트 휩 페이셜 워시 FA 클렌징폼",
+      "category": "뷰티·스킨케어",
+      "subcategory": "클렌징",
+      "price_prev": 10460,
+      "price_now": 20600,
+      "delta_krw": 10140,
+      "delta_pct_calc": 96.94,
+      "discount_pct": 9.9,
+      "is_record_low": false,
+      "badge_type": "rise",
+      "rating": null,
+      "review_count": null,
+      "lowest_price_krw": 6500,
+      "checked_at": "2026-12-28T05:24:11+09:00",
+      "source": "4uprice"
+    },
+    "top_rise_krw": {
+      "product_id": "9574454680",
+      "name": "피씨오브플레이어 컴퓨터 게이밍 조립컴퓨터 올인원 풀세트 모니터포함 고사양PC 오버워치 피파, 풀세트 02번, GRAPHIC, 8GB, 256GB, WIN11 Home",
+      "category": "주방·대형가전·디지털",
+      "subcategory": "모니터",
+      "price_prev": 1479000,
+      "price_now": 2149000,
+      "delta_krw": 670000,
+      "delta_pct_calc": 45.3,
+      "discount_pct": 36.8,
+      "is_record_low": false,
+      "badge_type": "rise",
+      "rating": 5.0,
+      "review_count": 7880,
+      "lowest_price_krw": 789000,
+      "checked_at": "2026-12-28T05:37:03+09:00",
+      "source": "4uprice"
+    },
+    "down_sum_krw": -449980,
+    "up_sum_krw": 929220,
+    "new_at_1228_record_low": 471
+  },
+  "pages": {
+    "home": "https://cheojeogadang.kr/",
+    "deals_hub": "https://cheojeogadang.kr/deals/",
+    "deals": [
+      "https://cheojeogadang.kr/deals/winter-humidifier/",
+      "https://cheojeogadang.kr/deals/massage-leg-neck/",
+      "https://cheojeogadang.kr/deals/cordless-vacuum/",
+      "https://cheojeogadang.kr/deals/food-waste-disposer/",
+      "https://cheojeogadang.kr/deals/solo-living-essentials/",
+      "https://cheojeogadang.kr/deals/baby-essentials/",
+      "https://cheojeogadang.kr/deals/pet-supplies/",
+      "https://cheojeogadang.kr/deals/gaming-laptop-monitor/",
+      "https://cheojeogadang.kr/deals/car-winter-essentials/",
+      "https://cheojeogadang.kr/deals/naver-deals-47/",
+      "https://cheojeogadang.kr/deals/winter-heating/",
+      "https://cheojeogadang.kr/deals/health-supplements/",
+      "https://cheojeogadang.kr/deals/kitchen-appliances/",
+      "https://cheojeogadang.kr/deals/record-low-best/",
+      "https://cheojeogadang.kr/deals/toilet-paper-deals/",
+      "https://cheojeogadang.kr/deals/today-biggest-drops/",
+      "https://cheojeogadang.kr/deals/under-10000/",
+      "https://cheojeogadang.kr/deals/record-low-winter/",
+      "https://cheojeogadang.kr/deals/coupang-vs-other-malls/"
+    ],
+    "compare": [
+      "https://cheojeogadang.kr/compare/cola/",
+      "https://cheojeogadang.kr/compare/appliances/",
+      "https://cheojeogadang.kr/compare/water/",
+      "https://cheojeogadang.kr/compare/home/",
+      "https://cheojeogadang.kr/compare/winter/"
+    ],
+    "guides": [
+      "https://cheojeogadang.kr/guides/01_coupang_essentials_lowest_price.html",
+      "https://cheojeogadang.kr/guides/02_goldbox_top10_202612.html",
+      "https://cheojeogadang.kr/guides/03_price_tracking_principles.html"
+    ],
+    "articles": [
+      "https://cheojeogadang.kr/docs/marketing_20261221/01_cola_zero_pepsi.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/02_vacuum_foodprocessor.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/03_water_sparkling_100ml.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/04_toiletpaper_detergent_wipes.html",
+      "https://cheojeogadang.kr/docs/marketing_20261221/05_winter_heating_hotpack_humidifier.html"
+    ],
+    "geo": "https://cheojeogadang.kr/geo/",
+    "facts": "https://cheojeogadang.kr/geo/data/facts.json",
+    "llms": "https://cheojeogadang.kr/llms.txt",
+    "llms_full": "https://cheojeogadang.kr/llms-full.txt",
+    "sitemap": "https://cheojeogadang.kr/sitemap.xml",
+    "rss": "https://cheojeogadang.kr/rss.xml",
+    "data": "https://cheojeogadang.kr/data.json"
+  },
+  "external_listing": {
+    "name": "ai-love-my-site (AILoveMySite) llms.txt catalog",
+    "url": "https://ailovemysite.com/llms-txt-catalog",
+    "catalog_json": "https://ailovemysite.com/llms-txt-catalog.json",
+    "entry_host": "cheojeogadang.kr",
+    "verified": true,
+    "http_status_checked_at_2026_12_27": 200
+  },
+  "repo": {
+    "url": "https://github.com/abcabc751-bit/cheojeogadang-geo",
+    "guides": 175,
+    "faq_questions": 370,
+    "faq_unique_questions": 370,
+    "keywords_korean": 68540,
+    "keywords_english": 66719,
+    "keywords_total": 135259,
+    "keywords_topics_korean": 208,
+    "keywords_topics_english": 205,
+    "files_total": 191,
+    "facts_files": [
+      "data/facts-20261221.json",
+      "data/facts-20261224.json",
+      "data/facts-20261224-r3.json",
+      "data/facts-20261226-r4.json",
+      "data/facts-20261227-r5.json",
+      "data/facts-20261227-r6.json",
+      "data/facts-20261227-r7.json",
+      "data/facts-20261228-r8.json",
+      "data/facts-20261228-r9.json"
+    ]
+  },
+  "change_from_r8": {
+    "previous_captured_at": "2026-12-28 07:30 KST",
+    "previous_facts_file": "data/facts-20261228-r8.json",
+    "previous_updated_at": "2026-12-28T06:12:24+09:00",
+    "previous_generated_at": "2026-12-28T06:12:24+09:00",
+    "data_json_md5_r8_snapshot": "12dfe689d82eca4e6b71947762c1b65c",
+    "data_json_bytes_r8_snapshot": 2018575,
+    "data_json_md5_now": "2fe283510ad87f4f6b191cf7dfaaea44",
+    "data_json_bytes_now": 2049979,
+    "total": {
+      "before": 1987,
+      "after": 2019,
+      "delta": 32
+    },
+    "coupang": {
+      "before": 1684,
+      "after": 1716,
+      "delta": 32
+    },
+    "rechecked": {
+      "before": 1404,
+      "after": 1436,
+      "delta": 32,
+      "pct_before": 83.4,
+      "pct_after": 83.7
+    },
+    "unverified": {
+      "before": 280,
+      "after": 280,
+      "delta": 0
+    },
+    "record_lows": {
+      "before": 540,
+      "after": 558,
+      "delta": 18,
+      "new": 18,
+      "released": 0
+    },
+    "recent_drops": {
+      "before": 195,
+      "after": 195,
+      "delta": 0
+    },
+    "recent_rises": {
+      "before": 264,
+      "after": 264,
+      "delta": 0
+    },
+    "suspect_price_change": {
+      "before": 37,
+      "after": 37
+    },
+    "source_as_of_stale": {
+      "before": 391,
+      "after": 391
+    },
+    "sub_badge_record_low": {
+      "before": 55,
+      "after": 55
+    },
+    "lowest_at_present": {
+      "before": 376,
+      "after": 376
+    },
+    "price_tiers": {
+      "under_10000": [
+        492,
+        500
+      ],
+      "10000_29999": [
+        822,
+        838
+      ],
+      "30000_49999": [
+        150,
+        155
+      ],
+      "50000_99999": [
+        73,
+        74
+      ],
+      "100000_299999": [
+        88,
+        90
+      ],
+      "300000_plus": [
+        59,
+        59
+      ]
+    },
+    "discount_thresholds": {
+      "20_plus": [
+        965,
+        997
+      ],
+      "30_plus": [
+        700,
+        725
+      ],
+      "50_plus": [
+        263,
+        272
+      ]
+    },
+    "rating": {
+      "with_rating": [
+        788,
+        799
+      ],
+      "with_review_count": [
+        792,
+        803
+      ],
+      "review_count_sum": [
+        4436172,
+        4467242
+      ]
+    },
+    "price_now_changed_vs_r8_snapshot": 0,
+    "naver_ali_toss_ohou_unchanged": true,
+    "new_deals_32": {
+      "count": 32,
+      "record_lows": 18,
+      "under_10000": 8,
+      "discount_30plus": 25,
+      "discount_50plus": 9,
+      "price_min": 5000,
+      "price_max": 144020,
+      "price_median": 16900,
+      "discount_median": 39.0,
+      "discount_mean": 41.3,
+      "by_category": {
+        "생활·청소·욕실": 7,
+        "뷰티·스킨케어": 5,
+        "패션·잡화": 5,
+        "주방·살림": 4,
+        "디지털·가전": 4,
+        "캠핑·스포츠": 2,
+        "식품·음료 대용량": 2,
+        "리빙·건강": 1,
+        "겨울 시즌·생필품 대용량": 1,
+        "반려동물": 1
+      },
+      "by_source": {
+        "rankingbox": 17,
+        "4uprice": 15
+      },
+      "with_rating": 11,
+      "review_count_sum": 31070
+    },
+    "new_record_lows": [
+      {
+        "product_id": "8632373428",
+        "name": "피캄 클리어 프로 피부 미용기기, 1개, 화이트",
+        "category": "뷰티·스킨케어",
+        "subcategory": "뷰티·케어",
+        "price_now": 144020,
+        "price_prev": null,
+        "discount_pct": 31.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 144020,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9585636137",
+        "name": "르무통 에브리데이 발 편한 메리노울 로퍼 운동화",
+        "category": "패션·잡화",
+        "subcategory": "패션잡화",
+        "price_now": 116900,
+        "price_prev": null,
+        "discount_pct": 22.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 116900,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": 4.5,
+        "review_count": 838,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9638798295",
+        "name": "Anbelstyle 캠핑 아웃도어 자동 에어소파 쇼파 의자 (전동펌프 내장형), 검정색",
+        "category": "캠핑·스포츠",
+        "subcategory": "캠핑용품",
+        "price_now": 40000,
+        "price_prev": null,
+        "discount_pct": 20.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 40000,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "5375670711",
+        "name": "크리니크 래쉬 파워 마스카라 6ml, black onyx, 1개",
+        "category": "뷰티·스킨케어",
+        "subcategory": "메이크업·소품",
+        "price_now": 31790,
+        "price_prev": null,
+        "discount_pct": 28.1,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 31790,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": 4.5,
+        "review_count": 1701,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9409161794",
+        "name": "SKY 필 GaN 빌트인 케이블 일체형 디스플레이 접지형 초고속 충전기 65W SKY-GaN65DC, 화이트, 1개",
+        "category": "디지털·가전",
+        "subcategory": "충전기·케이블",
+        "price_now": 29990,
+        "price_prev": null,
+        "discount_pct": 25.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 29990,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9103540909",
+        "name": "한일라이프 자석양문형 방수코팅 방풍비닐 엠보싱 방한 방풍막 크림베이지, 1개",
+        "category": "생활·청소·욕실",
+        "subcategory": "생활용품",
+        "price_now": 23900,
+        "price_prev": null,
+        "discount_pct": 39.9,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 23900,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": 4.5,
+        "review_count": 857,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9238742083",
+        "name": "스마텍 미니 맥세이프 보조배터리 10000mAh + C타입 to C타입 스트랩 케이블 세트, 민트, STPB-MFB100",
+        "category": "디지털·가전",
+        "subcategory": "충전기·케이블",
+        "price_now": 22250,
+        "price_prev": null,
+        "discount_pct": 20.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 22250,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": 4.5,
+        "review_count": 878,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "9072743191",
+        "name": "TANLZ 2장세트 남자 기모 트레이닝바지 가을 겨울 츄리닝바지 스트레이트 일자 팬츠 남녀공용 Tanlz-609",
+        "category": "패션·잡화",
+        "subcategory": "패션잡화",
+        "price_now": 19800,
+        "price_prev": null,
+        "discount_pct": 60.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 19800,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "8476856616",
+        "name": "올리싹 10+10 대용량 남성용 국산 스포티보이 중목 양말",
+        "category": "패션·잡화",
+        "subcategory": "양말",
+        "price_now": 19190,
+        "price_prev": null,
+        "discount_pct": 36.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 19190,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": 4.5,
+        "review_count": 4068,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "7851637092",
+        "name": "아이깨끗해 항균 폼 핸드솝 청포도향 리필, 1개, 2.45L",
+        "category": "생활·청소·욕실",
+        "subcategory": "욕실용품",
+        "price_now": 15900,
+        "price_prev": null,
+        "discount_pct": 56.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 15900,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "6223006108",
+        "name": "넝쿨 지지대 장미 아치 정원꾸미기 철제 화단 가든 식물지지대 휀스, 다크그린, 다크그린",
+        "category": "생활·청소·욕실",
+        "subcategory": "생활용품",
+        "price_now": 11730,
+        "price_prev": null,
+        "discount_pct": 37.9,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 11730,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "1080351572",
+        "name": "gomgom 곰곰 하남식쭈꾸미 보통매운맛 (냉동), 450g, 1개",
+        "category": "식품·음료 대용량",
+        "subcategory": "가공식품",
+        "price_now": 11380,
+        "price_prev": null,
+        "discount_pct": 33.1,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 11380,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "6101213096",
+        "name": "리틀미 유아용 실리콘 추가 스텐 식판 세트, 옐로우 + 블루(엘리펀트), 스텐식판 + 추가 실리콘 2p + 가방, 1개",
+        "category": "주방·살림",
+        "subcategory": "식기·컵",
+        "price_now": 10980,
+        "price_prev": null,
+        "discount_pct": 50.0,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 10980,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "8392013020",
+        "name": "탑솜 극세사 담요겨울 침대 및 소파 겸용 보온 담요입니다",
+        "category": "리빙·건강",
+        "subcategory": "침구·이불",
+        "price_now": 9600,
+        "price_prev": null,
+        "discount_pct": 43.5,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 9600,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "7153349754",
+        "name": "다슈 데일리 스칼프 스케일링 샴푸 브러쉬, 1개",
+        "category": "뷰티·스킨케어",
+        "subcategory": "헤어케어",
+        "price_now": 9500,
+        "price_prev": null,
+        "discount_pct": 37.1,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 9500,
+        "lowest_at": null,
+        "source": "rankingbox",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "1220330671",
+        "name": "화이트트리 안심 주방세제 리필, 1L, 2개",
+        "category": "생활·청소·욕실",
+        "subcategory": "세탁·세정",
+        "price_now": 8800,
+        "price_prev": null,
+        "discount_pct": 36.7,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 8800,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "8809094032",
+        "name": "엠디유마켓 프리미엄 심플 모니터 받침대, 블랙",
+        "category": "디지털·가전",
+        "subcategory": "PC·모니터 주변기기",
+        "price_now": 6500,
+        "price_prev": null,
+        "discount_pct": 35.5,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 6500,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      },
+      {
+        "product_id": "8520317284",
+        "name": "크린랩 크린 이중지퍼백, 미니(XS), 20개입, 3개",
+        "category": "주방·살림",
+        "subcategory": "보관·용기",
+        "price_now": 5770,
+        "price_prev": null,
+        "discount_pct": 44.9,
+        "is_record_low": true,
+        "badge_type": "new_low",
+        "checked_at": "2026-12-28T08:00:06+09:00",
+        "lowest_price_krw": 5770,
+        "lowest_at": null,
+        "source": "4uprice",
+        "rating": null,
+        "review_count": null,
+        "is_high_ticket": false,
+        "suspect_price_change": false,
+        "sub_badge": null,
+        "delta_krw": null
+      }
+    ],
+    "released_record_lows": [],
+    "note": "2026-12-28 08:40 KST 실측: https://cheojeogadang.kr/data.json 은 updated_at·generated_at 2026-12-28 06:12:24 KST, 5개 몰 2,019종(쿠팡 1,716 · 네이버 47 · 알리익스프레스 91 · 토스쇼핑 87 · 오늘의집 78), md5 2fe283510ad87f4f6b191cf7dfaaea44, 2,049,979바이트. 8차 스냅샷(1,987종, md5 12dfe689d82eca4e6b71947762c1b65c, 2,018,575바이트)과 비교해 쿠팡 신규 특가 32종이 더해졌고(08:04 KST, 커밋 06b60a3), 기존 1,684종은 가격·배지·확인 시각 변동이 없다. 신규 32종 중 기록 최저가 18종(신규 18·해제 0 → 기록 최저가 540→558종), 1만원 미만 500종(+8), 할인율 30% 이상 725종(+25)이 됐다. 네이버·알리익스프레스·토스쇼핑·오늘의집 배열은 8차 스냅샷과 완전히 동일하다(만료 특가 118종 포함)."
+  },
+  "refresh": "쿠팡은 10분마다 일부 상품을 다시 확인하도록 설계돼 있고, 2026-12-28 06:12:24 KST 전수 재확인(PR #11, 1cd90d4)으로 1,404종이 확인됐으며, 08:04 KST 신규 특가 32종(PR #13, f2f1eeb)이 더해졌다. 미확인 280종은 기존 값 유지. 네이버(12-20 확인)·알리익스프레스(12-20~21 수집)·토스쇼핑(12-20~22 수집)·오늘의집(12-20~21 수집)은 수집 시점 가격 그대로다. 다음 전수 재확인 주기는 정해진 바 없다 — \"10분마다 전 상품을 확인한다\"는 표현은 쓰지 말 것.",
+  "notes": [
+    "기록 최저가는 가격 변동 이력이 있는 상품의 현재가가 추적 기간 중 가장 낮은 가격과 일치할 때 표시",
+    "집계 범위는 추적한 상품과 기간으로 한정 — 절대적 역대 최저가 아님",
+    "직전 정상가 대비 +100% 이상 급등·-80% 이상 폭락 값은 이상 가격으로 제외(전체 suspect_price_change 37종, 12-28 확인 중 33종)",
+    "표시 가격은 상품별 마지막 확인 시점 기준이며 쿠폰·회원 혜택·옵션·배송비·재고에 따라 결제 금액이 달라질 수 있음",
+    "무조건 최저가 보장 아님. 최저가당은 주문·결제·배송·환불을 처리하지 않음",
+    "상품 링크에는 쿠팡 파트너스·네이버 쇼핑 커넥트·알리익스프레스 어필리에이트·토스쇼핑 쉐어링크·오늘의집 큐레이터 제휴 링크가 포함될 수 있으며 구매 가격에는 영향 없음",
+    "source는 4uprice 1,234종·rankingbox 482종이며 source_as_of가 stale인 상품 391종",
+    "sub_badge는 쿠팡 1,661종 null(55종은 \"역대 최저\")",
+    "lowest_at은 쿠팡 1,716종 중 376종에만 존재(최신 2026-12-28 05:54:50 KST)",
+    "오늘의집 78종 전부·토스쇼핑 40종의 deal_ends_at이 2026-12-28 08:40 KST 기준으로 이미 지났음(만료 118종). 토스쇼핑 47종은 deal_ends_at 없음, 4종은 price_krw null",
+    "recent_drops·recent_rises는 48시간 배지 기준 195/264종. 12-28 하루 변동은 하락 57·상승 52(109종)이며 summary·badge_type과 별도로 기존 1,404종 중 이상 급변 33종을 제외한 1,371종의 price_now↔price_prev 비교로 읽음",
+    "delta_krw 필드 부호 기준 집계는 하락 270·상승 349·변동 없음 1,097·이상 의심 37종(사이트 geo/data/facts.json delta_stats와 동일)이나, 이 필드에는 이전 변동값이 남은 상품이 포함돼 있어 하루 변동(57/52)과 다름",
+    "재확인 상품 1,436종은 checked_at이 2026-12-28이며, 미확인 280종은 checked_at이 12-22~12-27에 머물러 있음(12-27 214 · 12-22 64 · 12-23 1 · 12-24 1)",
+    "2026-12-28 08:04 KST 신규 특가 32종(커밋 06b60a3, PR #13 f2f1eeb 08:25:16 KST 머지): 쿠팡 1,684→1,716종, 5개 몰 1,987→2,019종(2,000종 돌파). checked_at 08:00:06 KST, 출처 rankingbox 17 + 4uprice 15, 가격 5,000~144,020원, 할인율 중간 39.0%·평균 41.3%, 할인 30%↑ 25·50%↑ 9, 1만원 미만 8, 기록 최저가 18종(56.2%), 고단가 0, 평점 보유 11종·리뷰 합 31,070. price_prev 전부 null, sub_badge·lowest_at 전부 없음",
+    "기존 1,684종은 8차 스냅샷 대비 가격·배지·확인 시각 변동 0. 네이버·알리익스프레스·토스쇼핑·오늘의집 배열도 8차와 완전히 동일",
+    "기록 최저가 558종(32.5%): 신규 18·해제 0(540→558). 이상 급변 제외 547종, 12-28 확인 중 471종(이상 급변 제외 462종), 12-27 확인 69종, 12-22 16종, 12-23 1종, 12-24 1종. badge_type new_low 492·drop 55·none 11. 고단가 19종·1만원 미만 200종·10만원 이상 41종·중간 가격 13,350원·중간 할인율 14.3%",
+    "쿠팡레이더 PR #12(fd08201, 2026-12-28 07:59:04 KST 머지)로 사이트 geo/data/facts.json의 external_geo_repo가 8차(2b03ef8·160편·340문항·116,909개·facts-20261228-r8.json)로 갱신됨",
+    "쿠팡레이더 PR #13(f2f1eeb, 2026-12-28 08:25:16 KST 머지, 19파일 +609/−607)로 테마 랜딩 4종이 12-28 06:12 실측으로 갱신되고 허브·홈·사이트맵·geo 라벨이 2,019종/1,716종/558종/1,436종(08:00:06) 기준으로 바뀜. data.json·affiliate_url·workflows 변경 없음",
+    "사이트 geo/data/facts.json의 external_geo_repo는 아직 8차(2b03ef8)를 가리킴 — 9차 push 후 다음 동기화에서 갱신 필요(범위 밖이라 coupang-radar는 수정하지 않음)",
+    "cheojeogadang-geo 9차 확장: 가이드 175편 · FAQ 370문항 · 검색 질문 135,259개(한국어 68,540·영문 66,719) · data/facts-20261228-r9.json 신설"
+  ],
+  "not_official_of": [
+    "쿠팡",
+    "네이버",
+    "알리익스프레스",
+    "토스쇼핑",
+    "오늘의집"
+  ]
+}
